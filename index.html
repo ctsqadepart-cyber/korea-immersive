@@ -1,0 +1,207 @@
+<!doctype html>
+<!--
+  韓國沉浸式旅遊：首爾與釜山（Korea Immersive Travel）
+  類似 Google Immersive View 的韓國首爾與釜山 3D 互動旅遊網站，可直接部署到 GitHub Pages。
+  ‧ 3D 地球與地形：CesiumJS（不使用 Cesium ion，完全免金鑰）
+  ‧ 圖資：國土地理院航空照片／高程、OpenStreetMap 地圖與建築
+  ‧ 照片：Wikimedia Commons；環景：Three.js；街景：Mapillary（選用）
+-->
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <!-- viewport-fit=cover 讓 iPhone 瀏海/圓角區域也能使用，並以 safe-area 留白 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1720">
+  <meta name="description" content="以 3D 地形、景點沉浸模式、街景照片與語音導覽探索韓國首爾與釜山。">
+  <!-- 加入主畫面後以全螢幕 App 形式開啟（iOS 無網頁全螢幕 API 時的替代方案） -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>韓國沉浸式旅遊｜Korea Immersive Travel</title>
+  <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <!-- CesiumJS 的介面樣式（版本與 data/config.json 的 cesiumVersion 一致） -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cesium@1.145.0/Build/Cesium/Widgets/widgets.css"
+        integrity="sha384-ghEeMdcWWzRv/BPeUcX835vcKDGrxvROXisl/Btpv3GeekBUXTSPVcFJpI1Tcrgp" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Cesium 需要知道 Workers／Assets 的位置；指向同一個 CDN 版本
+    window.CESIUM_BASE_URL = "https://cdn.jsdelivr.net/npm/cesium@1.145.0/Build/Cesium/";
+  </script>
+  <!-- integrity（SRI）確保 CDN 檔案未被竄改；升級 Cesium 版本時請一併更新雜湊值（見 INSTALL.md） -->
+  <script src="https://cdn.jsdelivr.net/npm/cesium@1.145.0/Build/Cesium/Cesium.js" defer
+          integrity="sha384-D1oR8FyBDsJWkPeydGJTh8nJg5/++9sqchzJuu+oGQPmgbwu3aJmoVj3BTowr6t6" crossorigin="anonymous"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <!-- 3D 場景 -->
+  <div id="cesium" aria-label="3D map"></div>
+
+  <!-- 載入畫面 -->
+  <div id="loader" class="loader">
+    <div class="loader-logo" aria-hidden="true">
+      <svg viewBox="0 0 64 64"><path d="M8 48 L32 16 L56 48 Z M8 52 H56 V56 H8 Z" fill="currentColor"/></svg>
+    </div>
+    <div class="loader-title" data-i18n="appName">韓國沉浸式旅遊</div>
+    <div class="loader-text" data-i18n="loading">正在載入 3D 地形…</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <!-- 頂部工具列 -->
+  <header id="topbar" class="topbar">
+    <button id="btnMenu" class="icon-btn only-mobile" data-i18n-title="menu" aria-label="menu">
+      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="brand">
+      <div class="brand-name" data-i18n="appName">韓國沉浸式旅遊</div>
+      <div class="brand-sub" data-i18n="subtitle">3D 探索首爾與釜山</div>
+    </div>
+    <div class="toolbar">
+      <button id="btnHome" class="tool" data-i18n-title="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-i18n="home">全道鳥瞰</span></button>
+      <button id="btnLayer" class="tool" data-i18n-title="layerMap"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5zm-9 9l9 5 9-5M3 16l9 5 9-5"/></svg><span id="layerLabel" data-i18n="layerMap">地圖</span></button>
+      <button id="btnNight" class="tool" data-i18n-title="night"><svg viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg><span id="nightLabel" data-i18n="night">夜景</span></button>
+      <button id="btnFlight" class="tool" data-i18n-title="flight"><svg viewBox="0 0 24 24"><path d="M2 16l20-8-8 13-2-6z"/></svg><span data-i18n="flight">自由飛行</span></button>
+      <button id="btnFullscreen" class="tool" data-i18n-title="fullscreen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span id="fsLabel" data-i18n="fullscreen">全螢幕</span></button>
+      <label class="lang">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+        <select id="langSelect" data-i18n-title="language" aria-label="language"></select>
+      </label>
+    </div>
+  </header>
+
+  <!-- 左側（手機為底部抽屜）：景點與路線清單 -->
+  <aside id="sidebar" class="sidebar">
+    <div class="sheet-handle only-mobile" aria-hidden="true"></div>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="places" role="tab" data-i18n="places">景點</button>
+      <button class="tab" data-tab="routes" role="tab" data-i18n="routes">路線</button>
+    </div>
+    <div class="tab-body" data-body="places">
+      <input id="searchBox" class="search" type="search" data-i18n-placeholder="search" placeholder="搜尋景點…">
+      <div id="regionChips" class="chips"></div>
+      <ul id="placeList" class="place-list"></ul>
+    </div>
+    <div class="tab-body hidden" data-body="routes">
+      <ul id="routeList" class="route-list"></ul>
+    </div>
+    <footer class="side-foot">
+      <button id="btnAbout" class="link-btn" data-i18n="about">關於</button>
+      <a class="link-btn" href="CREDITS.md" target="_blank" rel="noopener" data-i18n="credits">資料來源與授權</a>
+    </footer>
+  </aside>
+
+  <!-- 沉浸模式：景點詳細面板 -->
+  <section id="detail" class="detail hidden" aria-live="polite">
+    <div class="sheet-handle only-mobile" aria-hidden="true"></div>
+    <button id="detailClose" class="icon-btn detail-close" data-i18n-title="exitImmersive"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div id="detailHero" class="hero"></div>
+    <div class="detail-body">
+      <div class="detail-meta"><span id="detailRegion" class="badge"></span><span id="detailCat" class="badge badge-ghost"></span><span id="detailElev" class="muted"></span></div>
+      <h2 id="detailTitle"></h2>
+      <p id="detailSummary" class="lead"></p>
+      <div class="action-row">
+        <button id="btnSpeak" class="pill primary"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM16 8a5 5 0 0 1 0 8M19 5a9 9 0 0 1 0 14"/></svg><span data-i18n="playGuide">語音導覽</span></button>
+        <button id="btnOrbit" class="pill toggle on"><svg viewBox="0 0 24 24"><path d="M12 5a7 7 0 1 1-7 7M5 5v7h7"/></svg><span data-i18n="orbit">環繞</span></button>
+        <button id="btnPano" class="pill hidden"><svg viewBox="0 0 24 24"><path d="M2 7c6-2 14-2 20 0v10c-6-2-14-2-20 0z"/></svg><span data-i18n="panorama">環景照片</span></button>
+        <button id="btnViewpoint" class="pill hidden"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span data-i18n="viewpoint">展望台視角</span></button>
+        <button id="btnShare" class="pill"><svg viewBox="0 0 24 24"><path d="M15 5l5 5-5 5M20 10H9a5 5 0 0 0-5 5v4"/></svg><span data-i18n="share">分享連結</span></button>
+      </div>
+      <div class="time-row">
+        <label for="timeSlider"><span data-i18n="timeOfDay">時間</span> <b id="timeValue">12:00</b></label>
+        <input id="timeSlider" type="range" min="0" max="23.75" step="0.25" value="12">
+      </div>
+      <div class="dtabs" role="tablist">
+        <button class="dtab active" data-dtab="history" data-i18n="history">歷史</button>
+        <button class="dtab" data-dtab="street" data-i18n="streetView">街景照片</button>
+      </div>
+      <div class="dtab-body" data-dbody="history">
+        <p id="detailHistory" class="history"></p>
+        <div class="tip"><b data-i18n="tips">旅遊小提示</b><p id="detailTips"></p></div>
+        <a id="detailWiki" class="link-btn" target="_blank" rel="noopener"></a>
+      </div>
+      <div class="dtab-body hidden" data-dbody="street">
+        <div id="mapillaryBox" class="mapillary hidden"></div>
+        <a id="mapillaryLink" class="pill wide" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 15l4-8 4 8"/></svg><span data-i18n="openMapillary">在 Mapillary 開啟街景</span></a>
+        <h4 data-i18n="nearbyPhotos">附近的實景照片</h4>
+        <div id="nearbyGrid" class="photo-grid"></div>
+        <button id="btnNearby" class="pill wide" data-i18n="loadNearby">載入更多附近照片</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 模擬旅遊 HUD -->
+  <section id="tourHud" class="tour-hud hidden">
+    <div class="tour-top">
+      <span id="tourName" class="tour-name"></span>
+      <span id="tourStep" class="muted"></span>
+    </div>
+    <div id="tourStatus" class="tour-status"></div>
+    <div class="tour-progress"><span id="tourBar"></span></div>
+    <div class="tour-ctrl">
+      <button id="tourPrev" class="icon-btn" data-i18n-title="prev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6M6 6v12"/></svg></button>
+      <button id="tourPlay" class="icon-btn big" data-i18n-title="pause"><svg viewBox="0 0 24 24"><path id="tourPlayIcon" d="M8 5h3v14H8zM13 5h3v14h-3z"/></svg></button>
+      <button id="tourNext" class="icon-btn" data-i18n-title="next"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6M18 6v12"/></svg></button>
+      <button id="tourStop" class="pill" data-i18n="stopTour">結束旅程</button>
+    </div>
+  </section>
+
+  <!-- 自由飛行 HUD -->
+  <section id="flightHud" class="flight-hud hidden">
+    <div class="flight-info">
+      <span><span data-i18n="altitude">高度</span> <b id="fAlt">0</b> m</span>
+      <span><span data-i18n="speed">速度</span> <b id="fSpd">0</b> km/h</span>
+      <button id="flightExit" class="pill" data-i18n="exitFlight">結束飛行</button>
+    </div>
+    <div id="flightHelp" class="flight-help"></div>
+    <!-- 觸控搖桿（手機） -->
+    <div id="joystick" class="joystick"><div class="knob"></div></div>
+    <div class="vbtns">
+      <button id="vUp" class="icon-btn big" aria-label="up"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></button>
+      <button id="vBoost" class="icon-btn" aria-label="boost"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></button>
+      <button id="vDown" class="icon-btn big" aria-label="down"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+    </div>
+  </section>
+
+  <!-- 照片燈箱 -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button id="lbClose" class="icon-btn lb-close" data-i18n-title="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button id="lbPrev" class="icon-btn lb-nav lb-prev" data-i18n-title="prev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <div id="lbStage" class="lb-stage"><img id="lbImg" alt=""></div>
+    <button id="lbNext" class="icon-btn lb-nav lb-next" data-i18n-title="next"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    <div id="lbCaption" class="lb-caption"></div>
+  </div>
+
+  <!-- Three.js 環景檢視 -->
+  <div id="panoView" class="pano hidden" role="dialog" aria-modal="true">
+    <div id="panoCanvas" class="pano-canvas"></div>
+    <button id="panoClose" class="icon-btn lb-close" data-i18n-title="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="pano-hint" data-i18n="panoHint">拖曳環顧四周</div>
+    <div id="panoCaption" class="lb-caption"></div>
+  </div>
+
+  <!-- 關於 -->
+  <div id="aboutDlg" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h3 data-i18n="about">關於</h3>
+      <p data-i18n="aboutText"></p>
+      <p><a href="CREDITS.md" target="_blank" rel="noopener" data-i18n="credits">資料來源與授權</a></p>
+      <!-- 語音導覽使用的聲音（依目前語言列出；繁體中文只列華語聲音，不含粵語） -->
+      <div class="voice-row">
+        <label for="voiceSelect" data-i18n="voice">語音導覽聲音</label>
+        <div class="voice-ctrl">
+          <select id="voiceSelect"></select>
+          <button id="voiceTest" class="pill" data-i18n="voiceTest">試聽</button>
+        </div>
+      </div>
+      <button class="pill primary" data-close data-i18n="close">關閉</button>
+    </div>
+  </div>
+
+  <!-- 全螢幕隱藏介面時的還原按鈕（iOS） -->
+  <button id="showUi" class="pill show-ui hidden" data-i18n="showUi">顯示介面</button>
+
+  <div id="toast" class="toast" role="status"></div>
+  <div id="credits" class="credits"></div>
+</body>
+</html>

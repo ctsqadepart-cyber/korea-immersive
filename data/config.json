@@ -1,0 +1,60 @@
+{
+ "_說明": "網站設定。所有圖資皆為免費、免金鑰服務；mapillaryToken 留空時，街景會改用 Wikimedia Commons 照片並提供 Mapillary 網站連結。",
+ "title": {
+  "zh-TW": "韓國沉浸式旅遊：首爾與釜山",
+  "ja": "韓国イマーシブ旅行：ソウルと釜山",
+  "en": "Korea Immersive Travel: Seoul & Busan"
+ },
+ "defaultLanguage": "zh-TW",
+ "home": {
+  "lon": 128.3,
+  "lat": 36.2,
+  "height": 1000000,
+  "heading": 0,
+  "pitch": -82
+ },
+ "cesiumVersion": "1.145.0",
+ "threeVersion": "0.170.0",
+ "mapillaryJsVersion": "4.1.2",
+ "mapillaryToken": "",
+ "imagery": {
+  "photo": {
+   "url": "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2021_3857/default/g/{z}/{x}/{y}.jpg",
+   "maximumLevel": 13,
+   "rectangle": [
+    124.0,
+    33.0,
+    132.0,
+    39.0
+   ],
+   "credit": "Sentinel-2 cloudless – https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2021)",
+   "creditUrl": "https://s2maps.eu"
+  },
+  "photoHD": {
+   "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+   "maximumLevel": 19,
+   "minimumLevel": 8,
+   "rectangle": [
+    124.0,
+    33.0,
+    132.0,
+    39.0
+   ],
+   "credit": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "creditUrl": "https://www.esri.com/"
+  },
+  "osm": {
+   "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+   "maximumLevel": 19,
+   "credit": "© OpenStreetMap contributors"
+  }
+ },
+ "terrain": {
+  "primary": "",
+  "primaryMaxLevel": 14,
+  "fallback": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png",
+  "fallbackMaxLevel": 14,
+  "credit": "Terrain Tiles (Mapzen, AWS Open Data：SRTM, GMTED, NASADEM ほか)"
+ },
+ "prefectureOutline": "data/korea-outline.json"
+}

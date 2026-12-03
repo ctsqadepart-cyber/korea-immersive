@@ -1,0 +1,166 @@
+{
+ "routes": [
+  {
+   "id": "seoul-palaces",
+   "color": "#ff9f43",
+   "cruiseAltitude": 700,
+   "stops": [
+    "gyeongbokgung",
+    "bukchon",
+    "changdeokgung",
+    "jongmyo",
+    "deoksugung"
+   ],
+   "name": {
+    "zh-TW": "首爾・朝鮮王朝宮殿巡禮",
+    "ja": "ソウル・朝鮮王朝の宮殿めぐり",
+    "en": "Seoul: Joseon Palaces Walk"
+   },
+   "description": {
+    "zh-TW": "從景福宮出發，穿過北村韓屋巷弄到昌德宮與宗廟，最後在德壽宮的石牆路結束，一天走完朝鮮王朝的核心。",
+    "ja": "景福宮を出発し、北村の韓屋の路地から昌徳宮と宗廟へ。最後は徳寿宮の石垣の道で締めくくる、朝鮮王朝の中心を巡る1日コースです。",
+    "en": "From Gyeongbokgung through the hanok lanes of Bukchon to Changdeokgung and Jongmyo, ending on the stone-wall road at Deoksugung — the heart of Joseon in a day."
+   },
+   "duration": {
+    "zh-TW": "建議 1 天",
+    "ja": "目安 1日",
+    "en": "1 day"
+   }
+  },
+  {
+   "id": "seoul-modern",
+   "color": "#48dbfb",
+   "cruiseAltitude": 1100,
+   "stops": [
+    "cheonggyecheon",
+    "ddp",
+    "myeongdong",
+    "namsan",
+    "banpo",
+    "lotte-tower"
+   ],
+   "name": {
+    "zh-TW": "首爾・都心、漢江與夜景",
+    "ja": "ソウル・都心・漢江と夜景",
+    "en": "Seoul: Downtown, Han River & Night Views"
+   },
+   "description": {
+    "zh-TW": "沿清溪川走到東大門設計廣場，再到明洞聖堂與南山塔，晚上在盤浦大橋看噴泉，最後以樂天世界塔收尾。",
+    "ja": "清渓川に沿って東大門デザインプラザへ。明洞聖堂と南山タワーを経て、夜は盤浦大橋の噴水を見て、最後はロッテワールドタワーへ。",
+    "en": "Follow Cheonggyecheon to Dongdaemun Design Plaza, then Myeongdong Cathedral and Namsan Tower, watch the Banpo fountain at night and finish at Lotte World Tower."
+   },
+   "duration": {
+    "zh-TW": "建議 1～2 天",
+    "ja": "目安 1〜2日",
+    "en": "1–2 days"
+   }
+  },
+  {
+   "id": "seoul-mountain",
+   "color": "#1dd1a1",
+   "cruiseAltitude": 1400,
+   "stops": [
+    "bukhansan",
+    "bukchon",
+    "namsan"
+   ],
+   "name": {
+    "zh-TW": "首爾・山與城的天際線",
+    "ja": "ソウル・山と街のスカイライン",
+    "en": "Seoul: Mountains & Skyline"
+   },
+   "description": {
+    "zh-TW": "從北漢山白雲臺的高處鳥瞰首爾，再下到北村，最後登上南山，比較三個高度看到的城市。",
+    "ja": "北漢山・白雲台からソウルを見下ろし、北村へ下りて、最後は南山に登る。3つの高さから街を見比べるコースです。",
+    "en": "See Seoul from high on Baegundae in Bukhansan, drop into Bukchon, then climb Namsan — three heights, three views of the city."
+   },
+   "duration": {
+    "zh-TW": "建議 1 天",
+    "ja": "目安 1日",
+    "en": "1 day"
+   }
+  },
+  {
+   "id": "busan-east",
+   "color": "#54a0ff",
+   "cruiseAltitude": 1400,
+   "stops": [
+    "yonggungsa",
+    "haeundae",
+    "cinema-center",
+    "gwangalli",
+    "oryukdo",
+    "un-memorial"
+   ],
+   "name": {
+    "zh-TW": "釜山・海岸線與夜景",
+    "ja": "釜山・海岸線と夜景",
+    "en": "Busan: Coastline & Night Views"
+   },
+   "description": {
+    "zh-TW": "從海東龍宮寺的海邊寺院出發，經海雲台、釜山電影殿堂與廣安里，再到五六島與聯合國紀念公園。",
+    "ja": "海辺の寺・海東龍宮寺から海雲台、釜山映画の殿堂、広安里を経て、五六島と国連記念公園へ。",
+    "en": "From the seaside temple of Haedong Yonggungsa via Haeundae, the Busan Cinema Center and Gwangalli to Oryukdo and the UN Memorial Cemetery."
+   },
+   "duration": {
+    "zh-TW": "建議 2 天",
+    "ja": "目安 2日",
+    "en": "2 days"
+   }
+  },
+  {
+   "id": "busan-west",
+   "color": "#c8a2ff",
+   "cruiseAltitude": 1400,
+   "stops": [
+    "yongdusan",
+    "jagalchi",
+    "gamcheon",
+    "songdo",
+    "taejongdae"
+   ],
+   "name": {
+    "zh-TW": "釜山・南浦老街與港口",
+    "ja": "釜山・南浦の旧市街と港",
+    "en": "Busan: Nampo Old Town & Harbour"
+   },
+   "description": {
+    "zh-TW": "龍頭山與札嘎其市場一帶是釜山的舊港區，接著走訪彩色的甘川洞，最後到松島與影島的太宗臺看海。",
+    "ja": "龍頭山とチャガルチ市場は釜山の旧港エリア。続いて色鮮やかな甘川洞を訪ね、最後は松島と影島の太宗台で海を眺めます。",
+    "en": "Yongdusan and Jagalchi are Busan's old harbour quarter; then colourful Gamcheon, and finally the sea at Songdo and Taejongdae on Yeongdo."
+   },
+   "duration": {
+    "zh-TW": "建議 2 天",
+    "ja": "目安 2日",
+    "en": "2 days"
+   }
+  },
+  {
+   "id": "seoul-to-busan",
+   "color": "#ff6b6b",
+   "cruiseAltitude": 6000,
+   "stops": [
+    "gyeongbokgung",
+    "lotte-tower",
+    "beomeosa",
+    "yongdusan",
+    "haeundae"
+   ],
+   "name": {
+    "zh-TW": "縱貫韓國：從首爾到釜山",
+    "ja": "韓国縦断：ソウルから釜山へ",
+    "en": "Across Korea: Seoul to Busan"
+   },
+   "description": {
+    "zh-TW": "從景福宮與樂天世界塔的首爾，飛越約 330 公里的國土，抵達釜山的梵魚寺、龍頭山與海雲台，一次體驗兩座城市的不同風貌。",
+    "ja": "景福宮とロッテワールドタワーのソウルから、約330キロの国土を飛び越え、釜山の梵魚寺、龍頭山、海雲台へ。2つの都市の違いを一度に味わえます。",
+    "en": "From Gyeongbokgung and Lotte World Tower in Seoul, fly across about 330 km of Korea to Beomeosa, Yongdusan and Haeundae in Busan — two very different cities in one tour."
+   },
+   "duration": {
+    "zh-TW": "建議 4～5 天",
+    "ja": "目安 4〜5日",
+    "en": "4–5 days"
+   }
+  }
+ ]
+}

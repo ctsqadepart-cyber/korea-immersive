@@ -1,0 +1,1521 @@
+{
+ "regions": [
+  {
+   "id": "seoul-old",
+   "name": {
+    "zh-TW": "首爾・古都與北漢山",
+    "ja": "ソウル・古都と北漢山",
+    "en": "Seoul: Old Capital & Bukhansan"
+   }
+  },
+  {
+   "id": "seoul-modern",
+   "name": {
+    "zh-TW": "首爾・都心、漢江與江南",
+    "ja": "ソウル・都心・漢江・江南",
+    "en": "Seoul: Downtown, Han River & Gangnam"
+   }
+  },
+  {
+   "id": "busan-east",
+   "name": {
+    "zh-TW": "釜山・海雲台與東部",
+    "ja": "釜山・海雲台と東部",
+    "en": "Busan: Haeundae & East"
+   }
+  },
+  {
+   "id": "busan-west",
+   "name": {
+    "zh-TW": "釜山・南浦與西南部",
+    "ja": "釜山・南浦と南西部",
+    "en": "Busan: Nampo & Southwest"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "gyeongbokgung",
+   "region": "seoul-old",
+   "category": "palace",
+   "coords": [
+    126.977,
+    37.5796
+   ],
+   "elevation": 51.1,
+   "camera": {
+    "heading": 0,
+    "pitch": -30,
+    "range": 1000
+   },
+   "name": {
+    "zh-TW": "景福宮・光化門",
+    "ja": "景福宮・光化門",
+    "en": "Gyeongbokgung Palace & Gwanghwamun"
+   },
+   "summary": {
+    "zh-TW": "朝鮮王朝的正宮，背倚北岳山、面向首爾市中心，是首爾最具代表性的古蹟。",
+    "ja": "朝鮮王朝の正宮。北岳山を背に、ソウル中心部に面して建つ、ソウルを代表する史跡です。",
+    "en": "The main palace of the Joseon dynasty, set against Bugaksan and facing downtown Seoul — the city's signature historic site."
+   },
+   "history": {
+    "zh-TW": "景福宮由開國君主太祖於 1395 年興建，是朝鮮王朝的法宮。1592 年壬辰倭亂中被焚毀，之後荒廢約兩百七十年，直到 1867 年高宗時由興宣大院君主導重建。日本殖民時期許多殿閣被拆除，並在宮前興建朝鮮總督府大樓，該建築已於 1990 年代中期拆除，宮殿至今仍在持續復原；正門光化門則於 2010 年依原貌重建。正殿勤政殿是國寶，慶會樓則是舉辦國宴的水上樓閣。",
+    "ja": "景福宮は1395年に初代の太祖が建てた朝鮮王朝の正宮です。1592年の壬辰倭乱で焼失し、約270年間荒れたまま放置され、1867年に高宗の下で興宣大院君が再建しました。日本統治期に多くの建物が取り壊され、正面には朝鮮総督府庁舎が建てられましたが、これは1990年代半ばに撤去され、宮殿は今も復元が続いています。正門の光化門は2010年に元の姿で再建されました。正殿の勤政殿は国宝、慶会楼は宴を催した池上の楼閣です。",
+    "en": "Gyeongbokgung was built in 1395 by Taejo, the founder of Joseon, as the dynasty's principal palace. It burned in the Japanese invasions of 1592, lay in ruins for some 270 years, and was rebuilt in 1867 under Heungseon Daewongun for King Gojong. Under Japanese rule many halls were demolished and the Government-General building was erected in front of the palace; that building was removed in the mid-1990s and restoration continues today. The main gate, Gwanghwamun, was rebuilt in its original form in 2010. The throne hall Geunjeongjeon is a national treasure, and Gyeonghoeru was the pavilion over the pond used for state banquets."
+   },
+   "tips": {
+    "zh-TW": "週二休館；穿韓服入場免費。宮門前的守門將換崗儀式一天進行數次，時間以現場公告為準。",
+    "ja": "休館は火曜日。韓服を着ると入場無料です。宮門前の守門将交代式は1日数回、時間は現地の案内でご確認ください。",
+    "en": "Closed on Tuesdays; entry is free if you wear hanbok. The royal guard-changing ceremony is held several times a day — check the posted times."
+   },
+   "photos": [
+    {
+     "file": "Front view of the Imperial Throne Hall Geunjeongjeon at Gyeongbokgung Palace with blue sky in Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Interior view of the Geunjeongjeon Hall at Gyeongbokgung Palace in Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Front view of the Eastern side of the Imperial Throne Hall Geunjeongjeon at Gyeongbokgung Palace in Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Geunjeongjeon Seoul.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "en": "Gyeongbokgung",
+    "ja": "景福宮",
+    "zh": "景福宮"
+   },
+   "buildings": "gyeongbok"
+  },
+  {
+   "id": "changdeokgung",
+   "region": "seoul-old",
+   "category": "palace",
+   "coords": [
+    126.991,
+    37.5794
+   ],
+   "elevation": 56.7,
+   "camera": {
+    "heading": 0,
+    "pitch": -30,
+    "range": 900
+   },
+   "name": {
+    "zh-TW": "昌德宮・後苑",
+    "ja": "昌徳宮・後苑",
+    "en": "Changdeokgung Palace & Huwon"
+   },
+   "summary": {
+    "zh-TW": "朝鮮王朝在位時間最久的王宮，順著山形興建、與自然融為一體，並以祕苑「後苑」聞名。",
+    "ja": "朝鮮王朝で最も長く王宮として使われた宮殿。山の地形に沿って建てられ、「後苑」と呼ばれる秘苑で知られます。",
+    "en": "The Joseon palace used longest as a royal residence, laid out along the hillside, and famous for its secret garden, Huwon."
+   },
+   "history": {
+    "zh-TW": "昌德宮建於 1405 年，作為景福宮旁的離宮。壬辰倭亂中宮殿被燒毀，1610 年率先重建，其後約兩百六十年間實際上扮演主要王宮的角色，直到 1867 年景福宮重建。宮殿沒有採用嚴格的中軸對稱，而是依地形配置建築，被認為是朝鮮宮殿與自然和諧共存的典範，1997 年登錄為聯合國教科文組織世界遺產。後苑原是王室的庭園與讀書之處，有芙蓉池與愛蓮池等池亭。",
+    "ja": "昌徳宮は1405年、景福宮の離宮として建てられました。壬辰倭乱で焼失した後、1610年に先んじて再建され、以後約260年にわたり事実上の主要な王宮として使われ、1867年に景福宮が再建されるまで続きました。厳格な左右対称ではなく地形に合わせて建物を配しており、自然との調和の手本として1997年にユネスコ世界遺産に登録されました。後苑は王室の庭園で、芙蓉池や愛蓮池などの池と亭があります。",
+    "en": "Changdeokgung was built in 1405 as a secondary palace beside Gyeongbokgung. After it burned in the 1592 invasions it was rebuilt first, in 1610, and for roughly 260 years served as the principal royal residence until Gyeongbokgung was restored in 1867. Rather than a strict axial layout it follows the terrain, a model of harmony with nature, and was inscribed as a UNESCO World Heritage Site in 1997. Huwon, the rear garden, was the royal retreat, with ponds and pavilions such as Buyongji and Aeryeonji."
+   },
+   "tips": {
+    "zh-TW": "後苑需參加導覽才能進入，熱門時段建議事先預約；週一休館。秋天的楓紅最美。",
+    "ja": "後苑はガイドツアーでのみ入場でき、人気の時間帯は事前予約がおすすめです。休館は月曜日。紅葉の秋が見頃です。",
+    "en": "Huwon can only be entered on a guided tour — book ahead for popular slots. Closed Mondays; autumn foliage is the highlight."
+   },
+   "photos": [
+    {
+     "file": "Changdeokgung Seoul 3.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Injeongjeon Hall 01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0"
+    },
+    {
+     "file": "Injeongjeon Hall 04.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0"
+    },
+    {
+     "file": "Injeongjeon Hall 05.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0"
+    }
+   ],
+   "wiki": {
+    "en": "Changdeokgung",
+    "ja": "昌徳宮",
+    "zh": "昌德宮"
+   },
+   "buildings": "changdeok"
+  },
+  {
+   "id": "bukchon",
+   "region": "seoul-old",
+   "category": "village",
+   "coords": [
+    126.9835,
+    37.5826
+   ],
+   "elevation": 64.7,
+   "camera": {
+    "heading": 200,
+    "pitch": -30,
+    "range": 700
+   },
+   "name": {
+    "zh-TW": "北村韓屋村",
+    "ja": "北村韓屋村",
+    "en": "Bukchon Hanok Village"
+   },
+   "summary": {
+    "zh-TW": "夾在景福宮與昌德宮之間的山坡聚落，瓦屋頂的傳統韓屋一棟棟排開，背後可看到首爾的高樓。",
+    "ja": "景福宮と昌徳宮に挟まれた丘陵地にある集落。瓦屋根の伝統家屋「韓屋」が並び、背後にソウルの高層ビルが見えます。",
+    "en": "A hillside neighbourhood between Gyeongbokgung and Changdeokgung, where tiled-roof hanok stand in rows with Seoul's skyscrapers behind."
+   },
+   "history": {
+    "zh-TW": "「北村」意指景福宮與昌德宮北側的村落，朝鮮時代是高官與王室親族居住的地區。現存許多韓屋，是 1920–30 年代住宅需求增加時，由建築業者以小地塊興建的改良式韓屋，保留傳統外觀又適合都市生活。1970 年代以後高樓開發壓迫了老街區，首爾市自 2000 年代起以補助與規範保存韓屋，如今有人居住、也有茶屋與工坊。",
+    "ja": "「北村」は景福宮と昌徳宮の北側の村という意味で、朝鮮時代は高官や王族が暮らした地区です。現在残る韓屋の多くは、1920〜30年代の住宅需要の高まりの中で、小さな区画に建てられた都市型の韓屋で、伝統的な外観を保ちつつ都市生活に合う造りです。1970年代以降は高層開発が旧市街を圧迫しましたが、ソウル市は2000年代から補助金と規制で韓屋を保存しており、今も住民が暮らし、茶房や工房もあります。",
+    "en": "Bukchon means the 'northern village', north of the two palaces, where high officials and royal kin lived in the Joseon era. Many of the surviving hanok were built in the 1920s–30s on small lots as urban, adapted hanok that kept the traditional look while suiting city life. High-rise development squeezed the old quarter from the 1970s, and since the 2000s the city has preserved hanok through subsidies and rules; people still live here, alongside tea houses and workshops."
+   },
+   "tips": {
+    "zh-TW": "這裡是居民生活區，近年對遊客有時段與音量的規範，請依現場公告安靜參觀。",
+    "ja": "ここは住民の生活エリアです。近年は観光客に時間帯や騒音のルールがあるため、現地の案内に従って静かに歩きましょう。",
+    "en": "This is a residential area, and visitors now face time and noise rules — follow the posted notices and keep quiet."
+   },
+   "photos": [
+    {
+     "file": "Bukchon-ro 11-gil street with hanok houses at blue hour in Bukchon Hanok Village Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Traditional hanok house with wooden doors along a steeply sloping street in Bukchon Hanok Village Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Bukchon-ro 11-gil street with hanok houses in Bukchon Hanok Village Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Traditional hanok houses at golden hour in Bukchon Hanok Village in Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "en": "Bukchon Hanok Village",
+    "ja": "北村韓屋村",
+    "zh": "北村韓屋村"
+   },
+   "buildings": "bukchon"
+  },
+  {
+   "id": "jongmyo",
+   "region": "seoul-old",
+   "category": "heritage",
+   "coords": [
+    126.9942,
+    37.5744
+   ],
+   "elevation": 31.0,
+   "camera": {
+    "heading": 0,
+    "pitch": -30,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "宗廟",
+    "ja": "宗廟",
+    "en": "Jongmyo Shrine"
+   },
+   "summary": {
+    "zh-TW": "供奉朝鮮歷代君王與王后神主的王室祠堂，建築簡樸莊嚴，是首爾市中心難得的靜謐之處。",
+    "ja": "朝鮮歴代の王と王妃の位牌を祀る王室の霊廟。簡素で荘厳な建築で、ソウル都心では貴重な静けさがあります。",
+    "en": "The royal ancestral shrine of the Joseon kings and queens — austere, solemn, and a rare quiet corner of downtown Seoul."
+   },
+   "history": {
+    "zh-TW": "宗廟與景福宮同期，於朝鮮遷都漢陽後的 1394–95 年建造，之後歷經增建；壬辰倭亂時燒毀，1608 年重建。主殿「正殿」是長約百公尺的木造建築，被認為是亞洲最長的木造建築之一。宗廟 1995 年登錄為世界遺產，每年 5 月第一個星期日舉行的宗廟祭禮，伴隨著宗廟祭禮樂，也已列入聯合國教科文組織無形文化遺產。",
+    "ja": "宗廟は朝鮮が漢陽に遷都した後の1394〜95年に景福宮と同時期に建てられ、その後増築されました。壬辰倭乱で焼失し、1608年に再建されています。正殿は長さ約100メートルの木造建築で、アジア最長級の木造建築の一つとされます。1995年に世界遺産に登録され、毎年5月の第1日曜日に行われる宗廟祭礼と祭礼楽は、ユネスコ無形文化遺産にも登録されています。",
+    "en": "Jongmyo was built in 1394–95, soon after Joseon moved its capital to Hanyang, and was enlarged later; it burned in 1592 and was rebuilt in 1608. Its main hall, Jeongjeon, is a wooden building about 100 m long, regarded as one of the longest in Asia. Jongmyo became a World Heritage Site in 1995, and the Jongmyo Jerye ritual and its music, performed on the first Sunday of May, is on UNESCO's intangible heritage list."
+   },
+   "tips": {
+    "zh-TW": "多以定時導覽方式參觀；每年 5 月第一個週日的宗廟大祭值得安排。",
+    "ja": "見学は時間指定のガイドツアーが中心です。毎年5月第1日曜日の宗廟大祭に合わせる価値があります。",
+    "en": "Visits are mostly by timed guided tour; the ritual on the first Sunday of May is worth planning around."
+   },
+   "photos": [
+    {
+     "file": "Jongmyo Shrine 08.jpg",
+     "author": "Bgag",
+     "license": "CC0"
+    },
+    {
+     "file": "Jongmyo Shrine 07.jpg",
+     "author": "Bgag",
+     "license": "CC0"
+    },
+    {
+     "file": "Jongmyo Shrine 09.jpg",
+     "author": "Bgag",
+     "license": "CC0"
+    },
+    {
+     "file": "Jeongjeon, Jongmyo Shrine (detail) - Seoul, Korea.jpg",
+     "author": "Daderot",
+     "license": "Public domain"
+    }
+   ],
+   "wiki": {
+    "en": "Jongmyo",
+    "zh": "宗廟 (首爾)"
+   },
+   "buildings": "jongmyo"
+  },
+  {
+   "id": "deoksugung",
+   "region": "seoul-old",
+   "category": "palace",
+   "coords": [
+    126.9751,
+    37.5658
+   ],
+   "elevation": 46.2,
+   "camera": {
+    "heading": 0,
+    "pitch": -30,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "德壽宮・石牆路",
+    "ja": "徳寿宮・石垣の道",
+    "en": "Deoksugung Palace & Stone-Wall Road"
+   },
+   "summary": {
+    "zh-TW": "位於市政廳旁、傳統殿閣與西洋建築並立的小巧宮殿，近代韓國史的重要舞台。",
+    "ja": "市庁舎の隣にあり、伝統的な殿閣と西洋建築が並ぶ小さな宮殿。韓国近代史の舞台です。",
+    "en": "A compact palace beside City Hall where traditional halls and Western-style buildings stand together — a stage of modern Korean history."
+   },
+   "history": {
+    "zh-TW": "德壽宮原為王族的宅邸，壬辰倭亂後的 1593 年起，宣祖以此作為臨時行宮。1897 年高宗自俄國公使館回宮後在此宣布建立大韓帝國，宮內增建了 1900 年的靜觀軒與 1910 年落成的石造殿，後者由英國建築師哈丁設計，是新古典主義風格。宮牆外的石牆路是首爾有名的散步道。",
+    "ja": "徳寿宮はもとは王族の邸宅で、壬辰倭乱後の1593年から宣祖が仮の行宮として使いました。1897年に高宗がロシア公使館から還宮した後、ここで大韓帝国を宣布し、1900年の静観軒や、1910年完成のイギリス人建築家ハーディングが設計した新古典主義様式の石造殿が建てられました。宮の外の石垣の道は、ソウルで人気の散策路です。",
+    "en": "Deoksugung began as a royal family residence and from 1593, after the Japanese invasions, King Seonjo used it as a temporary palace. After Gojong returned from the Russian legation in 1897 he proclaimed the Korean Empire here, and the grounds gained the 1900 Jeonggwanheon and the neoclassical Seokjojeon, finished in 1910 to a design by the British architect George Harding. The stone-wall road outside is a favourite Seoul stroll."
+   },
+   "tips": {
+    "zh-TW": "週一休館，夜間常延長開放，點燈後的宮殿與市政廳高樓對比很特別。",
+    "ja": "休館は月曜日。夜間も開く日があり、ライトアップされた宮殿と市庁舎の高層ビルの対比が印象的です。",
+    "en": "Closed Mondays; it often opens into the evening, when the lit palace contrasts with the towers of City Hall."
+   },
+   "photos": [
+    {
+     "file": "Seokjojeon.jpg",
+     "author": "Kimhs5400(블루시티)",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Seokjojeon Deoksugung ROK.jpg",
+     "author": "元諜報員",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Seokjojeon of Deoksugung palace.jpg",
+     "author": "Pip1024",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Seokjojeon interior 09.jpg",
+     "author": "Seefooddiet",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "en": "Deoksugung",
+    "ja": "徳寿宮",
+    "zh": "德壽宮"
+   },
+   "buildings": "deoksu"
+  },
+  {
+   "id": "bukhansan",
+   "region": "seoul-old",
+   "category": "mountain",
+   "coords": [
+    126.9772,
+    37.6594
+   ],
+   "elevation": 780.5,
+   "camera": {
+    "heading": 190,
+    "pitch": -22,
+    "range": 3500
+   },
+   "name": {
+    "zh-TW": "北漢山國立公園・白雲臺",
+    "ja": "北漢山国立公園・白雲台",
+    "en": "Bukhansan National Park & Baegundae"
+   },
+   "summary": {
+    "zh-TW": "在首爾市區就能看到的花崗岩山群，最高峰白雲臺約 836 公尺，是市民假日最愛的登山地。",
+    "ja": "ソウル市街からも見える花崗岩の山並み。最高峰の白雲台は約836メートルで、市民に人気の登山地です。",
+    "en": "A granite massif visible from central Seoul; the highest peak, Baegundae, is about 836 m and a weekend favourite for locals."
+   },
+   "history": {
+    "zh-TW": "北漢山是首爾北側的花崗岩山地，白雲臺、仁壽峰、萬景臺三座主峰合稱「三角山」。1983 年指定為國立公園，因為緊鄰大都市而遊客很多。山中有 1711 年肅宗時代修築的北漢山城，作為保衛漢城的後方要塞；許多寺院與城門遺跡散布其間。",
+    "ja": "北漢山はソウル北側の花崗岩の山地で、白雲台・仁寿峰・万景台の3峰を合わせて「三角山」と呼ばれます。1983年に国立公園に指定され、大都市に隣接するため入山者が非常に多い山です。山中には1711年、粛宗の時代に築かれた北漢山城があり、漢城を守る後方の要塞でした。寺院や城門の遺構も点在します。",
+    "en": "Bukhansan is the granite upland north of Seoul; its three main peaks — Baegundae, Insubong and Mangyeongdae — are together called Samgaksan. It became a national park in 1983 and, being next to a huge city, draws very large numbers of hikers. In the hills stands the Bukhansanseong fortress, built in 1711 under King Sukjong as a rear stronghold for Hanyang, along with temples and gate ruins."
+   },
+   "tips": {
+    "zh-TW": "週末人多，山頂岩壁濕滑時請特別小心，並注意日落時間。",
+    "ja": "週末は混み合います。岩場が濡れていると滑りやすいので注意し、日没時刻も確認しましょう。",
+    "en": "Busy on weekends; take care on wet granite and mind the sunset time."
+   },
+   "photos": [
+    {
+     "file": "Baegundae Terrace of Bukhansan in Spring in Korea.jpg",
+     "author": "Jo Hanshin",
+     "license": "CC0"
+    },
+    {
+     "file": "End of Journey (Baegundae Peak Bukhansan Natl. Park).jpg",
+     "author": "Eugenia15",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Baegundae in BukHan Mt.jpg",
+     "author": "Cube52",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Baegundae Peak.jpg",
+     "author": "Lcarrion88",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "en": "Bukhansan",
+    "ja": "北漢山",
+    "zh": "北漢山"
+   }
+  },
+  {
+   "id": "cheonggyecheon",
+   "region": "seoul-modern",
+   "category": "park",
+   "coords": [
+    126.9784,
+    37.5693
+   ],
+   "elevation": 88.2,
+   "camera": {
+    "heading": 60,
+    "pitch": -30,
+    "range": 900
+   },
+   "name": {
+    "zh-TW": "清溪川",
+    "ja": "清渓川",
+    "en": "Cheonggyecheon Stream"
+   },
+   "summary": {
+    "zh-TW": "穿過首爾市中心的人工復原河道，高樓之間的一條水岸散步道。",
+    "ja": "ソウル都心を流れる復元された小川。高層ビルの間に続く水辺の散歩道です。",
+    "en": "A restored stream running through downtown Seoul — a waterside promenade between the towers."
+   },
+   "history": {
+    "zh-TW": "清溪川自朝鮮時代起就是漢陽的排水河道，因髒亂在 1950 年代起被覆蓋為暗渠，並在上方興建高架道路。2003 年起在市長李明博任內拆除高架、復原河道，並於 2005 年 10 月開放，成為都市再生的代表案例。現在河水以抽取漢江水與地下水循環供應，兩岸有橋與壁畫、夜間燈光。",
+    "ja": "清渓川は朝鮮時代から漢陽の排水路でしたが、衛生上の問題から1950年代以降に暗渠化され、その上に高架道路が造られました。2003年に李明博市長の下で高架を撤去して河川の復元が始まり、2005年10月に開通して、都市再生の代表例となりました。現在の水は漢江の水や地下水を循環させて流しており、両岸には橋や壁画、夜のライトアップがあります。",
+    "en": "Cheonggyecheon served as Hanyang's drainage channel in the Joseon era, was covered over from the 1950s and topped by an elevated expressway. In 2003, under mayor Lee Myung-bak, the expressway was torn down and the stream restored; it opened in October 2005 and became a model of urban regeneration. Its flow is now supplied by pumped Han River and ground water, and the banks have bridges, murals and night lighting."
+   },
+   "tips": {
+    "zh-TW": "夏天傍晚特別涼快；起點在清溪廣場，順著水流往東走可到東大門。",
+    "ja": "夏の夕方は特に涼しく過ごせます。起点は清渓広場で、流れに沿って東へ歩くと東大門に着きます。",
+    "en": "Especially cool on summer evenings; start at Cheonggye Plaza and walk east with the water to Dongdaemun."
+   },
+   "photos": [
+    {
+     "file": "Cheonggyecheon stream at sunrise with trees in Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Cheonggyecheon stream with flowers and bridge at sunrise near Cheonggye Plaza in Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Cheonggyecheon tree-lined stream and footbridge at sunrise in Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Cheonggyecheon evening 2.jpg",
+     "author": "kallerna This photo was taken with Fujifilm X-T30",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "en": "Cheonggyecheon"
+   },
+   "buildings": "cheonggye"
+  },
+  {
+   "id": "ddp",
+   "region": "seoul-modern",
+   "category": "landmark",
+   "coords": [
+    127.0094,
+    37.5672
+   ],
+   "elevation": 35.7,
+   "camera": {
+    "heading": 0,
+    "pitch": -32,
+    "range": 900
+   },
+   "name": {
+    "zh-TW": "東大門設計廣場（DDP）",
+    "ja": "東大門デザインプラザ（DDP）",
+    "en": "Dongdaemun Design Plaza (DDP)"
+   },
+   "summary": {
+    "zh-TW": "流線形的銀色曲面建築，由札哈・哈蒂設計，是首爾的設計與時尚中心。",
+    "ja": "ザハ・ハディドが設計した、流線形の銀色の曲面建築。ソウルのデザインとファッションの拠点です。",
+    "en": "A flowing silver-skinned building designed by Zaha Hadid — Seoul's hub for design and fashion."
+   },
+   "history": {
+    "zh-TW": "DDP 位於原東大門運動場舊址，由建築師札哈・哈蒂設計，2014 年 3 月開幕。外牆使用數萬片鋁板，造型幾乎沒有直角，是「新未來主義」的代表作；施工時挖出的朝鮮時代城牆與軍營遺跡也被保存並公開展示。周邊是東大門批發服飾商圈，夜晚營業到很晚；廣場上的 LED 玫瑰花園在夜間點亮。",
+    "ja": "DDPは旧東大門運動場の跡地に、建築家ザハ・ハディドの設計で建てられ、2014年3月に開館しました。外壁には数万枚のアルミパネルが使われ、ほとんど直角のない造形で新未来主義の代表作とされます。工事中に出土した朝鮮時代の城壁や軍営の遺構も保存・公開されています。周辺は東大門の卸売ファッション街で夜遅くまで営業し、広場のLEDバラ園は夜に灯ります。",
+    "en": "DDP stands on the site of the former Dongdaemun Stadium, designed by Zaha Hadid and opened in March 2014. Its skin of tens of thousands of aluminium panels and its near-absence of right angles make it a landmark of neo-futurism; Joseon-era fortress walls and barracks found during construction were preserved and put on show. The surrounding Dongdaemun wholesale fashion district trades late into the night, and the plaza's LED rose garden lights up after dark."
+   },
+   "tips": {
+    "zh-TW": "夜間的 LED 玫瑰花園與外觀燈光最漂亮；周邊商圈到深夜都很熱鬧。",
+    "ja": "夜のLEDバラ園とライトアップが見どころ。周辺の商店街は夜遅くまでにぎわいます。",
+    "en": "Best after dark for the LED rose garden and lighting; the shopping district stays lively late into the night."
+   },
+   "photos": [
+    {
+     "file": "20240601 144028 Dongdaemun Design Plaza, Seoul 08.jpg",
+     "author": "Dwxn",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Dongdaemun Design Plaza - DDP2376.jpg",
+     "author": "lumoplank",
+     "license": "CC0"
+    },
+    {
+     "file": "Dongdaemun Design Plaza grass.jpg",
+     "author": "Tristan Surtel",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Dongdaemun Design Plaza - DDP2369.jpg",
+     "author": "lumoplank",
+     "license": "CC0"
+    }
+   ],
+   "wiki": {
+    "en": "Dongdaemun Design Plaza",
+    "ja": "東大門デザインプラザ"
+   },
+   "buildings": "ddp"
+  },
+  {
+   "id": "namsan",
+   "region": "seoul-modern",
+   "category": "landmark",
+   "coords": [
+    126.9882,
+    37.5512
+   ],
+   "elevation": 261.1,
+   "camera": {
+    "heading": 0,
+    "pitch": -24,
+    "range": 1800
+   },
+   "name": {
+    "zh-TW": "南山・N 首爾塔",
+    "ja": "南山・Nソウルタワー",
+    "en": "Namsan & N Seoul Tower"
+   },
+   "summary": {
+    "zh-TW": "首爾市中心的山丘，山頂的 N 首爾塔可以一覽整座城市與漢江。",
+    "ja": "ソウル中心部の丘。山頂のNソウルタワーから、街全体と漢江を一望できます。",
+    "en": "A hill in the middle of Seoul, topped by N Seoul Tower with views over the whole city and the Han River."
+   },
+   "history": {
+    "zh-TW": "南山高約 262 公尺，朝鮮時代是守護漢陽的內四山之一，山上留有首爾城郭與烽燧。N 首爾塔於 1971 年建成作為電視與廣播發射塔，1980 年起開放給一般民眾，塔高約 237 公尺。1962 年啟用的南山纜車與山間散步道，使這裡長年是市民的休憩去處；欄杆上掛滿情侶鎖。",
+    "ja": "南山は標高約262メートルで、朝鮮時代には漢陽を守る内四山の一つでした。山にはソウル城郭や烽燧台が残ります。Nソウルタワーは1971年にテレビ・ラジオの電波塔として完成し、1980年から一般公開されています。塔の高さは約237メートル。1962年に開業した南山ケーブルカーや山腹の遊歩道は、市民の憩いの場です。展望台の柵には恋人たちの南京錠がびっしり掛けられています。",
+    "en": "Namsan rises about 262 m and was one of the four inner mountains guarding Hanyang, with stretches of the Seoul fortress wall and beacon mounts. N Seoul Tower, finished in 1971 as a broadcasting tower and opened to the public in 1980, is about 237 m tall. The cable car, running since 1962, and the hillside paths make it a long-time local retreat, and the railings are covered in couples' love locks."
+   },
+   "tips": {
+    "zh-TW": "可搭纜車或沿步道爬上去；日落前後上山可以同時看到日景與夜景。",
+    "ja": "ケーブルカーか遊歩道で登れます。日没前後に行くと昼と夜の両方の景色を楽しめます。",
+    "en": "Take the cable car or walk up; around sunset you get both the day and night views."
+   },
+   "photos": [
+    {
+     "file": "N Seoul Tower complex staircase.jpg",
+     "author": "Kanishk0001",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "N Seoul Tower view 2.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Namsan Tower sunset, Seoul.jpg",
+     "author": "Rtflakfizer",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "N Seoul Tower (13952097192).jpg",
+     "author": "Eugene Lim from Hong Kong",
+     "license": "CC BY 2.0"
+    }
+   ],
+   "wiki": {
+    "en": "N Seoul Tower",
+    "ja": "Nソウルタワー",
+    "zh": "N首爾塔"
+   },
+   "buildings": "namsan"
+  },
+  {
+   "id": "myeongdong",
+   "region": "seoul-modern",
+   "category": "heritage",
+   "coords": [
+    126.9872,
+    37.5634
+   ],
+   "elevation": 53.0,
+   "camera": {
+    "heading": 0,
+    "pitch": -30,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "明洞聖堂",
+    "ja": "明洞聖堂",
+    "en": "Myeongdong Cathedral"
+   },
+   "summary": {
+    "zh-TW": "哥德式的紅磚教堂，坐落在購物街明洞的小山丘上，是韓國天主教會的母堂。",
+    "ja": "ショッピング街・明洞の丘に建つゴシック様式の赤レンガの教会。韓国カトリック教会の母教会です。",
+    "en": "A Gothic red-brick church on a small rise above the Myeongdong shopping streets — the mother church of Korean Catholicism."
+   },
+   "history": {
+    "zh-TW": "明洞聖堂的前身可追溯到 18 世紀末的韓國天主教初期，現在的哥德復興式建築由法國傳教士柯斯特神父設計，1898 年落成，是首爾第一座哥德式教堂。1970–80 年代民主化運動期間，教堂因為警察無法輕易進入，成為異議人士的避難所與集會場所，也被視為韓國民主化的象徵之一。",
+    "ja": "明洞聖堂のルーツは18世紀末の韓国カトリックの草創期にさかのぼります。現在のゴシック・リバイバル様式の建物は、フランス人宣教師コスト神父の設計で1898年に完成した、ソウル初のゴシック教会です。1970〜80年代の民主化運動の時期には、警察が簡単に立ち入れないことから、活動家の避難所・集会の場となり、韓国の民主化を象徴する場所の一つとされています。",
+    "en": "The roots of Myeongdong Cathedral reach back to early Korean Catholicism in the late 18th century; the present Gothic Revival building, designed by the French missionary Father Eugène Coste, was completed in 1898 as Seoul's first Gothic church. During the democracy movement of the 1970s–80s, the police could not easily enter, so it sheltered activists and hosted gatherings, and it is seen as a symbol of Korea's democratisation."
+   },
+   "tips": {
+    "zh-TW": "彌撒與禱告時間請保持安靜；周邊的明洞是購物與街頭美食的熱門區。",
+    "ja": "ミサや祈りの時間は静かに。周辺の明洞はショッピングと屋台グルメで人気のエリアです。",
+    "en": "Keep quiet during Mass and prayer; the surrounding Myeongdong is Seoul's hub for shopping and street food."
+   },
+   "photos": [
+    {
+     "file": "Myeongdong Cathedral 6.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Myeongdong Cathedral 2.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Myeongdong Cathedral 20240217.jpg",
+     "author": "Sean Young (@assanges)",
+     "license": "CC BY 4.0"
+    },
+    {
+     "file": "Korea Myeongdong Cathedral 06.jpg",
+     "author": "korea.net",
+     "license": "CC BY-SA 2.0"
+    }
+   ],
+   "wiki": {
+    "en": "Myeongdong Cathedral",
+    "ja": "明洞聖堂",
+    "zh": "明洞聖堂"
+   },
+   "buildings": "myeongdong"
+  },
+  {
+   "id": "banpo",
+   "region": "seoul-modern",
+   "category": "landmark",
+   "coords": [
+    126.9961,
+    37.5134
+   ],
+   "elevation": 5.0,
+   "camera": {
+    "heading": 0,
+    "pitch": -28,
+    "range": 1300
+   },
+   "name": {
+    "zh-TW": "盤浦大橋・月光彩虹噴泉",
+    "ja": "盤浦大橋・月光虹の噴水",
+    "en": "Banpo Bridge & Moonlight Rainbow Fountain"
+   },
+   "summary": {
+    "zh-TW": "跨越漢江的雙層大橋，橋側噴出的水柱在夜間配合燈光與音樂，形成彩虹般的噴泉秀。",
+    "ja": "漢江に架かる二層橋。夜になると橋の側面から噴き出す水が光と音楽に合わせて虹のような噴水ショーを見せます。",
+    "en": "A double-deck bridge over the Han River whose side-mounted jets, lit and set to music at night, make a rainbow fountain show."
+   },
+   "history": {
+    "zh-TW": "盤浦大橋 1982 年啟用，是上下兩層構造，下層的潛水橋在漢江水位上升時會被淹沒。2009 年在橋身兩側設置「月光彩虹噴泉」，水柱全長約 1,140 公尺，曾被金氏世界紀錄認定為世界最長的橋上噴泉。漢江公園一帶還有 2011 年落成的浮島建築「世雲」，周邊在夏季夜晚聚集許多野餐的市民。",
+    "ja": "盤浦大橋は1982年に開通した上下二層の橋で、下の潜水橋は漢江の水位が上がると水没します。2009年に橋の両側に設けられた「月光虹の噴水」は全長約1,140メートルで、橋に設置された噴水として世界最長とギネス世界記録に認定されました。漢江公園には2011年完成の浮島建築「セビッソム」などがあり、夏の夜はピクニックをする市民でにぎわいます。",
+    "en": "Banpo Bridge opened in 1982 as a two-level structure whose lower Jamsu Bridge is submerged when the Han River rises. The Moonlight Rainbow Fountain added to both sides in 2009 is about 1,140 m long and was recognised by Guinness as the world's longest bridge fountain. The riverside park also has the floating islands of Some Sevit (2011) and fills with picnickers on summer evenings."
+   },
+   "tips": {
+    "zh-TW": "噴泉僅在春至秋季傍晚夜間定時演出，時間與是否開放以官方公告為準。",
+    "ja": "噴水ショーは春〜秋の夕方・夜の決まった時間のみ。実施時間は公式の案内でご確認ください。",
+    "en": "The fountain shows run only in the evening from spring to autumn at set times — check the official schedule."
+   },
+   "photos": [
+    {
+     "file": "Banpo Moonlight Rainbow Fountain.jpg",
+     "author": "Cookinu",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Banpo Bridge Moonlight Rainbow Fountain at night - 2023-08-14.jpg",
+     "author": "Wvdp",
+     "license": "CC0"
+    },
+    {
+     "file": "Han River, Banpo Bridge (36).jpg",
+     "author": "Bryan Dorrough",
+     "license": "Public domain"
+    },
+    {
+     "file": "Jamsu Bridge Rainbow Fountain.jpg",
+     "author": "Photo and Share CC",
+     "license": "Public domain"
+    }
+   ],
+   "wiki": {
+    "en": "Banpo Bridge"
+   },
+   "buildings": "banpo"
+  },
+  {
+   "id": "lotte-tower",
+   "region": "seoul-modern",
+   "category": "landmark",
+   "coords": [
+    127.1025,
+    37.5126
+   ],
+   "elevation": 24.4,
+   "camera": {
+    "heading": 330,
+    "pitch": -26,
+    "range": 1700
+   },
+   "name": {
+    "zh-TW": "樂天世界塔・石村湖",
+    "ja": "ロッテワールドタワー・石村湖",
+    "en": "Lotte World Tower & Seokchon Lake"
+   },
+   "summary": {
+    "zh-TW": "高 555 公尺的超高層大樓，是韓國最高的建築，旁邊的石村湖四季各有景色。",
+    "ja": "高さ555メートルの超高層ビルで、韓国で最も高い建物。隣の石村湖は季節ごとに表情を変えます。",
+    "en": "A 555 m supertall — Korea's tallest building — beside Seokchon Lake, which changes with each season."
+   },
+   "history": {
+    "zh-TW": "樂天世界塔地上 123 層、高 555 公尺，2016 年完工、2017 年開放營業，頂部的觀景台「首爾天空」位於一百多層。旁邊的樂天世界是 1989 年開業的室內外遊樂園，石村湖畔每年 4 月初櫻花盛開，吸引大量遊客。",
+    "ja": "ロッテワールドタワーは地上123階・高さ555メートルで、2016年に竣工、2017年に開業しました。最上部近くにある展望台「ソウルスカイ」は100階を超える高さにあります。隣のロッテワールドは1989年開業の屋内外型テーマパークで、石村湖畔では毎年4月初めに桜が咲き、多くの人が訪れます。",
+    "en": "Lotte World Tower has 123 floors and rises 555 m; it was completed in 2016 and opened in 2017, its Seoul Sky observatory sitting above the 100th floor. Next door is Lotte World, the indoor-outdoor theme park open since 1989, and Seokchon Lake is crowded with visitors when its cherry trees bloom in early April."
+   },
+   "tips": {
+    "zh-TW": "4 月初的櫻花季與傍晚的塔身燈光是最佳時機。",
+    "ja": "4月初めの桜の時期と、夕暮れ時のタワーのライトアップがおすすめです。",
+    "en": "Best in early April for the cherry blossoms, or at dusk when the tower is lit."
+   },
+   "photos": [
+    {
+     "file": "Lotte World morning view 8.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Lotte World Tower near Cheongdam Bridge.jpg",
+     "author": "Ox1997cow",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Lotte World day view 5.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Lotte World Tower (2).jpg",
+     "author": "Шохбоз",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "ja": "ロッテワールドタワー"
+   },
+   "buildings": "lotte"
+  },
+  {
+   "id": "haeundae",
+   "region": "busan-east",
+   "category": "beach",
+   "coords": [
+    129.1604,
+    35.1587
+   ],
+   "elevation": 6.6,
+   "camera": {
+    "heading": 0,
+    "pitch": -30,
+    "range": 1800
+   },
+   "name": {
+    "zh-TW": "海雲台海水浴場",
+    "ja": "海雲台海水浴場",
+    "en": "Haeundae Beach"
+   },
+   "summary": {
+    "zh-TW": "韓國最有名的海水浴場，沙灘長約 1.5 公里，背後是海雲台新市區的摩天大樓群。",
+    "ja": "韓国で最も有名な海水浴場。砂浜は約1.5キロ続き、背後には海雲台の新市街の高層ビルが並びます。",
+    "en": "Korea's most famous beach, about 1.5 km of sand backed by the high-rise skyline of Haeundae's new district."
+   },
+   "history": {
+    "zh-TW": "「海雲臺」之名相傳來自新羅末期的學者崔致遠，他號「海雲」，在東側的冬柏島岩壁題刻了「海雲臺」。海雲台在 1980 年代之後成為釜山最大的觀光區，沿岸陸續興建高樓，被稱為「韓國的邁阿密」。每年夏季旺季有數百萬名遊客造訪，5 月則舉辦沙雕節。",
+    "ja": "「海雲台」の名は、新羅末期の学者・崔致遠（号は海雲）が東側の冬柏島の岩に「海雲台」と刻んだことに由来すると伝えられます。1980年代以降、釜山最大の観光地となり、海岸沿いに高層ビルが次々と建って「韓国のマイアミ」とも呼ばれます。夏の最盛期には数百万人が訪れ、5月には砂の彫刻祭も開かれます。",
+    "en": "The name Haeundae is said to come from the late-Silla scholar Choi Chi-won, whose pen name was Haeun ('sea cloud') and who carved 'Haeundae' into the rock at nearby Dongbaekseom. From the 1980s it grew into Busan's biggest resort district, with towers rising along the shore — sometimes called Korea's Miami. Millions visit in the summer peak, and a sand festival is held in May."
+   },
+   "tips": {
+    "zh-TW": "7–8 月人潮最多；清晨或傍晚散步最舒服，旁邊的冬柏島步道與海雲台市場也順路。",
+    "ja": "7〜8月は特に混雑します。早朝か夕方の散歩が快適で、冬柏島の遊歩道や海雲台市場も近くにあります。",
+    "en": "Busiest in July–August; early morning or dusk is best for a walk, with the Dongbaekseom path and Haeundae Market close by."
+   },
+   "photos": [
+    {
+     "file": "Haeundae Beach in Busan.jpg",
+     "author": "StephNurnberg",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "Avatar The Way of Water sand art on Haeundae Beach.jpg",
+     "author": "RonanHoogmoed",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Haeundae Beach and Haeundae LCT The Sharp.jpg",
+     "author": "A Fun Couple",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "Haeundae Beach 20200522 005.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "en": "Haeundae Beach"
+   },
+   "buildings": "haeundae"
+  },
+  {
+   "id": "gwangalli",
+   "region": "busan-east",
+   "category": "coast",
+   "coords": [
+    129.1186,
+    35.1534
+   ],
+   "elevation": 8.8,
+   "camera": {
+    "heading": 200,
+    "pitch": -28,
+    "range": 1700
+   },
+   "name": {
+    "zh-TW": "廣安里海灘・廣安大橋",
+    "ja": "広安里ビーチ・広安大橋",
+    "en": "Gwangalli Beach & Gwangan Bridge"
+   },
+   "summary": {
+    "zh-TW": "以夜景聞名的海灘，海面上橫跨著點亮 LED 的廣安大橋，沿岸滿是咖啡店與生魚片餐廳。",
+    "ja": "夜景で知られるビーチ。海にはLEDで彩られる広安大橋が架かり、沿岸にはカフェや刺身の店が並びます。",
+    "en": "A beach known for its night view, with the LED-lit Gwangan Bridge across the bay and cafés and raw-fish restaurants along the shore."
+   },
+   "history": {
+    "zh-TW": "廣安大橋（鑽石橋）是連接水營區與海雲台一帶的雙層懸索橋，全長約 7.4 公里，2003 年 1 月全線通車，是韓國規模最大的海上橋之一，夜間 LED 燈光會隨季節與活動變換顏色。廣安里海灘長約 1.4 公里，沙質細緻，每年 11 月會在此舉辦釜山國際煙火節。",
+    "ja": "広安大橋（ダイヤモンドブリッジ）は水営区と海雲台方面を結ぶ二層の吊り橋で、全長約7.4キロ。2003年1月に全線開通した韓国最大級の海上橋の一つで、夜のLEDは季節や行事に合わせて色が変わります。広安里ビーチは約1.4キロの細かい砂浜で、毎年11月には釜山国際花火大会が開かれます。",
+    "en": "Gwangan Bridge, the 'Diamond Bridge', is a double-deck suspension bridge of about 7.4 km linking Suyeong with the Haeundae side, fully opened in January 2003 and one of Korea's largest sea bridges; its LED lighting changes colour with the season and events. Gwangalli Beach is about 1.4 km of fine sand and hosts the Busan International Fireworks Festival each November."
+   },
+   "tips": {
+    "zh-TW": "日落後到海灘咖啡店看大橋點燈；煙火節期間非常擁擠。",
+    "ja": "日没後、ビーチのカフェで大橋の点灯を眺めましょう。花火大会の日はとても混雑します。",
+    "en": "Watch the bridge light up from a beachfront café after sunset; the fireworks festival is extremely crowded."
+   },
+   "photos": [
+    {
+     "file": "Gwangalli Beach and Gwangan Bridge Busan.jpg",
+     "author": "Masterhatch",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Gwangan Bridge and Gwangalli Beach - Gwangalli2721.jpg",
+     "author": "lumoplank",
+     "license": "CC0"
+    },
+    {
+     "file": "Gwangan Beach.JPG",
+     "author": "User:Richardirwin",
+     "license": "Public domain"
+    },
+    {
+     "file": "2012 Gwangalli Beach.jpg",
+     "author": "Choi2451",
+     "license": "Public domain"
+    }
+   ],
+   "wiki": {
+    "en": "Gwangan Bridge",
+    "ja": "広安大橋"
+   },
+   "buildings": "gwangalli"
+  },
+  {
+   "id": "yonggungsa",
+   "region": "busan-east",
+   "category": "temple",
+   "coords": [
+    129.2232,
+    35.1884
+   ],
+   "elevation": 15.3,
+   "camera": {
+    "heading": 250,
+    "pitch": -26,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "海東龍宮寺",
+    "ja": "海東龍宮寺",
+    "en": "Haedong Yonggungsa"
+   },
+   "summary": {
+    "zh-TW": "少見的海邊寺院，殿閣沿著崖壁與岩礁而建，可以邊參觀邊聽海浪聲。",
+    "ja": "海辺に建つ珍しい寺院。崖と岩礁に沿ってお堂が並び、波の音を聞きながら参拝できます。",
+    "en": "A rare seaside temple whose halls cling to the cliffs and rocks, with the sound of waves throughout."
+   },
+   "history": {
+    "zh-TW": "相傳海東龍宮寺由高麗末的高僧懶翁於 1376 年創建，與多數建在山中的韓國寺院不同，位於面海的岩岸上。壬辰倭亂時被燒毀，荒廢許久後在 1930 年代重建。寺內的海水觀音像面向大海，是這裡的象徵，許多信眾與遊客在清晨與新年日出時前來祈願。",
+    "ja": "海東龍宮寺は、高麗末の高僧・懶翁が1376年に創建したと伝えられます。山中に建つ多くの韓国の寺院と違い、海に面した岩場にあります。壬辰倭乱で焼失し、長く荒れたあと1930年代に再建されました。境内の海水観音像は海を向いて立ち、この寺の象徴で、早朝や元日の日の出に多くの人が祈りに訪れます。",
+    "en": "Haedong Yonggungsa is said to have been founded in 1376 by the Goryeo monk Naong and, unlike most Korean temples set in the mountains, stands on a rocky shore. It burned in the 1592 invasions, lay neglected, and was rebuilt in the 1930s. The Haesu Gwaneum (sea-facing Guanyin) statue is its emblem, and many come to pray at dawn and for the New Year sunrise."
+   },
+   "tips": {
+    "zh-TW": "階梯與石階較多，請穿好走的鞋；清晨人少、光線最美。",
+    "ja": "階段が多いので歩きやすい靴で。早朝は人が少なく光もきれいです。",
+    "en": "There are many steps, so wear sturdy shoes; early morning means fewer people and the best light."
+   },
+   "photos": [
+    {
+     "file": "Haedong Yonggungsa Temple near Busan.jpg",
+     "author": "Christian Bolz",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Haedong Yonggungsa Temple view on sea.JPG",
+     "author": "Londenp",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Haedong Yonggungsa Temple 20200522 044.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Haedong Yonggungsa Temple 20200522 001.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "en": "Haedong Yonggungsa",
+    "ja": "海東竜宮寺"
+   },
+   "buildings": "yonggungsa"
+  },
+  {
+   "id": "cinema-center",
+   "region": "busan-east",
+   "category": "culture",
+   "coords": [
+    129.1269,
+    35.1713
+   ],
+   "elevation": 5.7,
+   "camera": {
+    "heading": 0,
+    "pitch": -30,
+    "range": 900
+   },
+   "name": {
+    "zh-TW": "釜山電影殿堂（Centum City）",
+    "ja": "釜山映画の殿堂（センタムシティ）",
+    "en": "Busan Cinema Center (Centum City)"
+   },
+   "summary": {
+    "zh-TW": "釜山國際電影節的主場館，以巨大的 LED 屋頂為特色，周邊是新興商業區 Centum City。",
+    "ja": "釜山国際映画祭のメイン会場。巨大なLED屋根が特徴で、周辺は新しい商業地区センタムシティです。",
+    "en": "The main venue of the Busan International Film Festival, known for its giant LED roof, in the new Centum City district."
+   },
+   "history": {
+    "zh-TW": "釜山國際電影節於 1996 年首屆舉辦，最初以南浦洞一帶為中心，是亞洲最具代表性的電影節之一。釜山電影殿堂於 2011 年落成，由奧地利建築事務所 Coop Himmelb(l)au 設計，約 163 公尺長的懸臂屋頂載有大量 LED，據稱是世界最長級的懸挑屋頂。周邊的新世界 Centum City 百貨曾被金氏世界紀錄認定為世界最大的百貨公司。",
+    "ja": "釜山国際映画祭は1996年に第1回が開かれ、当初は南浦洞周辺が中心でした。アジアを代表する映画祭の一つです。釜山映画の殿堂は2011年に完成し、オーストリアの設計事務所クープ・ヒンメルブラウの設計で、全長約163メートルの片持ち屋根に大量のLEDが取り付けられています。隣接する新世界センタムシティ百貨店は、世界最大の百貨店としてギネス世界記録に認定されたことがあります。",
+    "en": "The Busan International Film Festival began in 1996, originally centred on Nampo-dong, and is one of Asia's leading festivals. The Busan Cinema Center opened in 2011, designed by the Austrian firm Coop Himmelb(l)au, with a cantilevered roof some 163 m long covered in LEDs, among the longest of its kind. The nearby Shinsegae Centum City has been recognised by Guinness as the world's largest department store."
+   },
+   "tips": {
+    "zh-TW": "電影節多在 10 月舉行；屋頂的 LED 燈光在夜間點亮。",
+    "ja": "映画祭は例年10月ごろ。屋根のLEDは夜にともります。",
+    "en": "The film festival is usually held in October; the roof's LEDs light up at night."
+   },
+   "photos": [
+    {
+     "file": "Busan Cinema Center at BIFF 2020 - 09.jpg",
+     "author": "밥풀떼기",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Busan Cinema Center at BIFF 2020 - 05.jpg",
+     "author": "밥풀떼기",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Busan Cinema Center at BIFF 2020 - 03.jpg",
+     "author": "밥풀떼기",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Busan Cinema Center Architecture 1.jpg",
+     "author": "Qian Ding",
+     "license": "CC BY-SA 2.0"
+    }
+   ],
+   "wiki": {},
+   "buildings": "cinema"
+  },
+  {
+   "id": "oryukdo",
+   "region": "busan-east",
+   "category": "coast",
+   "coords": [
+    129.1237,
+    35.0999
+   ],
+   "elevation": 11.6,
+   "camera": {
+    "heading": 300,
+    "pitch": -26,
+    "range": 1300
+   },
+   "name": {
+    "zh-TW": "五六島・天空步道",
+    "ja": "五六島・スカイウォーク",
+    "en": "Oryukdo & Skywalk"
+   },
+   "summary": {
+    "zh-TW": "釜山南端海上的一列礁島，從不同角度看起來有五個或六個，故名「五六島」。",
+    "ja": "釜山南端の沖に並ぶ岩礁の島々。見る角度によって5つにも6つにも見えることから「五六島」と呼ばれます。",
+    "en": "A line of rocky islets off Busan's southern tip that look like five or six depending on the angle — hence 'Oryukdo'."
+   },
+   "history": {
+    "zh-TW": "五六島位於南區的海岸外，岩礁因潮水漲退與觀看位置不同，看起來會是五座或六座。島上有燈塔，並與釜山的海防歷史有關。海岸一側的步道與 2013 年啟用的天空步道（Skywalk）讓人可以站在懸空的玻璃地板上俯瞰海面，周邊的海岸懸崖是釜山有名的賞景處。",
+    "ja": "五六島は南区の沖合にあり、岩礁は潮の満ち引きや見る位置によって5つにも6つにも見えます。島には灯台があり、釜山の海防の歴史とも関わります。海岸の遊歩道と、2013年にできたスカイウォークでは、宙に浮いたガラスの床から海面を見下ろせ、周辺の海食崖は釜山屈指の景勝地です。",
+    "en": "Oryukdo lies just off the coast of Nam-gu, and its rocks look like five or six depending on the tide and viewpoint. The islets carry a lighthouse and a place in Busan's coastal defence history. A path along the shore and the Skywalk, opened in 2013, let you stand on a glass floor over the water, and the coastal cliffs are one of Busan's classic views."
+   },
+   "tips": {
+    "zh-TW": "天空步道在強風或大浪時可能封閉；周邊的海岸步道適合半日散步。",
+    "ja": "強風や高波のときはスカイウォークが閉鎖されることがあります。周辺の海岸遊歩道は半日の散策にぴったりです。",
+    "en": "The Skywalk may close in strong wind or heavy swell; the coastal path nearby makes a good half-day walk."
+   },
+   "photos": [
+    {
+     "file": "Oryukdo Skywalk in Busan, South Korea.jpg",
+     "author": "Choi2451",
+     "license": "CC0"
+    },
+    {
+     "file": "Oryukdo Skywalk.jpg",
+     "author": "S099001",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Oryukdo SK View.JPG",
+     "author": "hyolee2",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Busan Oryukdo.jpg",
+     "author": "Suchan1905",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "en": "Oryukdo",
+    "ja": "五六島"
+   },
+   "buildings": "oryukdo"
+  },
+  {
+   "id": "beomeosa",
+   "region": "busan-east",
+   "category": "temple",
+   "coords": [
+    129.067,
+    35.2828
+   ],
+   "elevation": 364.9,
+   "camera": {
+    "heading": 0,
+    "pitch": -28,
+    "range": 900
+   },
+   "name": {
+    "zh-TW": "梵魚寺・金井山",
+    "ja": "梵魚寺・金井山",
+    "en": "Beomeosa Temple & Geumjeongsan"
+   },
+   "summary": {
+    "zh-TW": "位於金井山腰的古寺，是釜山最具代表性的佛寺，也是韓國華嚴宗的重要道場。",
+    "ja": "金井山の中腹にある古刹。釜山を代表する仏教寺院で、韓国華厳宗の重要な道場です。",
+    "en": "An old temple on the slopes of Geumjeongsan — Busan's best-known Buddhist temple and an important centre of the Hwaeom school."
+   },
+   "history": {
+    "zh-TW": "梵魚寺相傳於 678 年（新羅文武王時代）由義湘大師創建，寺名來自傳說中金井山山頂的「金色井水中有梵天魚」。壬辰倭亂時被燒毀，1613 年起重建，現存的大雄殿是寶物。寺院背後的金井山山頂一帶還有韓國最大規模的山城金井山城，可由寺院出發健行。",
+    "ja": "梵魚寺は678年（新羅・文武王の時代）に義湘大師が創建したと伝えられ、寺名は金井山の頂の金色の井戸に梵天の魚が棲んでいたという伝説に由来します。壬辰倭乱で焼失し、1613年から再建されました。現在の大雄殿は宝物です。寺の背後の金井山には韓国最大規模の山城・金井山城があり、寺から登山で訪ねられます。",
+    "en": "Beomeosa is traditionally said to have been founded in 678, in the reign of Silla's King Munmu, by the monk Uisang; the name comes from a legend of a golden well on the summit of Geumjeongsan where a fish from Brahma's heaven lived. It burned in the 1592 invasions and was rebuilt from 1613, and its Daeungjeon is a designated treasure. Above it stretches Geumjeongsanseong, Korea's largest mountain fortress, reachable on foot from the temple."
+   },
+   "tips": {
+    "zh-TW": "可參加寺院體驗（Temple Stay）；楓葉季的秋天與山林的清晨氣氛特別好。",
+    "ja": "寺院体験（テンプルステイ）ができます。紅葉の秋や、山の朝の雰囲気が格別です。",
+    "en": "Temple Stay programmes are available; autumn foliage and the mountain mornings are especially lovely."
+   },
+   "photos": [
+    {
+     "file": "Burimun gate and pine under blue sky at Beomeosa temple in Busan, South Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Front exterior view of Beomeosa temple with three stairs and blue sky in Busan South Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Exterior view of Beomeosa temple with rock stairs and blue sky in Busan South Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Front exterior view of Beomeosa temple with stairs and blue sky in Busan South Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "en": "Beomeosa",
+    "ja": "梵魚寺"
+   },
+   "buildings": "beomeosa"
+  },
+  {
+   "id": "gamcheon",
+   "region": "busan-west",
+   "category": "village",
+   "coords": [
+    129.0105,
+    35.0975
+   ],
+   "elevation": 148.5,
+   "camera": {
+    "heading": 330,
+    "pitch": -28,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "甘川洞文化村",
+    "ja": "甘川洞文化村",
+    "en": "Gamcheon Culture Village"
+   },
+   "summary": {
+    "zh-TW": "依山坡層層堆疊的彩色小屋聚落，被稱為「釜山的馬丘比丘」。",
+    "ja": "斜面に色とりどりの家が段々に重なる集落で、「釜山のマチュピチュ」と呼ばれます。",
+    "en": "A hillside of stacked, brightly coloured houses, nicknamed 'Busan's Machu Picchu'."
+   },
+   "history": {
+    "zh-TW": "甘川洞的起源是韓戰期間的難民聚落：1950 年代，大量逃難者與信徒在釜山西側山坡上搭起簡陋的住屋，之後逐漸形成密集的村落。2009 年起，藝術家與居民合作的「釜山的馬丘比丘之夢」計畫，把房屋漆成粉彩色、加上壁畫與裝置藝術，轉型為文化觀光地，也成為釜山最熱門的拍照景點。",
+    "ja": "甘川洞の起源は朝鮮戦争中の避難民の集落です。1950年代、多くの避難民や信徒が釜山西側の山の斜面に粗末な家を建て、次第に密集した村になりました。2009年からは、アーティストと住民が協力する「釜山のマチュピチュの夢」事業で、家々をパステルカラーに塗り、壁画やインスタレーションを加えて、文化観光地に生まれ変わりました。今では釜山で最も人気の撮影スポットです。",
+    "en": "Gamcheon began as a refugee settlement during the Korean War: in the 1950s large numbers of displaced people and religious followers built makeshift homes on this hillside west of the city, and it grew into a dense village. From 2009 the 'Dreaming of Busan's Machu Picchu' project, run by artists with residents, painted the houses in pastels and added murals and installations, turning it into a cultural tourist area and Busan's most popular photo spot."
+   },
+   "tips": {
+    "zh-TW": "這是居民仍在生活的社區，請避免大聲喧嘩與闖入住家；入口可取得地圖並蓋章遊玩。",
+    "ja": "今も住民が暮らす地区です。大声や住宅への立ち入りは控えましょう。入口でスタンプラリー用の地図が手に入ります。",
+    "en": "People still live here — keep voices down and stay out of homes; a stamp-trail map is available at the entrance."
+   },
+   "photos": [
+    {
+     "file": "Colorful houses in Gamcheon Culture Village at sunset in Busan South Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Gamcheon Culture Village.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0"
+    },
+    {
+     "file": "Gamcheon Culture Village 1.jpg",
+     "author": "Christophe95",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Busan Gamcheon Village 2022-10-09.jpg",
+     "author": "RonanHoogmoed",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "en": "Gamcheon Culture Village",
+    "ja": "甘川洞文化村"
+   },
+   "buildings": "gamcheon"
+  },
+  {
+   "id": "jagalchi",
+   "region": "busan-west",
+   "category": "food",
+   "coords": [
+    129.0306,
+    35.0966
+   ],
+   "elevation": 6.0,
+   "camera": {
+    "heading": 0,
+    "pitch": -30,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "札嘎其市場",
+    "ja": "チャガルチ市場",
+    "en": "Jagalchi Market"
+   },
+   "summary": {
+    "zh-TW": "韓國最大的海產市場，緊鄰碼頭，現場挑選活海鮮後可以請店家料理。",
+    "ja": "韓国最大の海産物市場。港のすぐそばで、生きた魚介を選んでその場で調理してもらえます。",
+    "en": "Korea's largest seafood market, right by the harbour, where you pick live seafood and have it cooked on the spot."
+   },
+   "history": {
+    "zh-TW": "札嘎其一帶原本是充滿碎石（韓語「자갈」）的海岸，市場的前身是韓戰期間難民與漁民在此叫賣海產的露天攤商，戰後逐漸發展成大型市場。現在的新札嘎其大樓於 2008 年落成，外形像一隻展翅的海鷗；一樓販售海鮮，二樓以上有餐廳，旁邊的露天攤商仍保留阿珠嬤（大嬸）叫賣的傳統風情。",
+    "ja": "チャガルチ一帯はもともと砂利（韓国語で「자갈」）の多い海岸でした。市場の前身は、朝鮮戦争中に避難民や漁師が海産物を売った露店で、戦後に大きな市場へ発展しました。現在の新チャガルチ・ビルは2008年に完成し、翼を広げたカモメのような形をしています。1階で海産物を売り、2階以上は食堂で、隣の露店ではアジュンマたちの威勢のいい売り声が今も響きます。",
+    "en": "The Jagalchi shore was once gravelly ('jagal' in Korean), and the market grew out of open-air stalls where refugees and fishers sold seafood during the Korean War, expanding into a major market afterwards. The present New Jagalchi building, opened in 2008, is shaped like a spreading seagull: seafood is sold on the ground floor with restaurants above, while the outdoor stalls keep the tradition of the ajumma vendors' calls."
+   },
+   "tips": {
+    "zh-TW": "早上與午前最熱鬧；點活魚料理前請先確認價格與重量。",
+    "ja": "午前中が最もにぎわいます。生きた魚を注文する前に、価格と重さを確認しましょう。",
+    "en": "Liveliest in the morning; check price and weight before ordering live fish."
+   },
+   "photos": [
+    {
+     "file": "Jagalchi Market 01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0"
+    },
+    {
+     "file": "Jagalchi Market 02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0"
+    },
+    {
+     "file": "Jagalchi Market 20200523 018.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Jagalchi Market 20200523 007.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "ja": "チャガルチ市場"
+   },
+   "buildings": "jagalchi"
+  },
+  {
+   "id": "yongdusan",
+   "region": "busan-west",
+   "category": "landmark",
+   "coords": [
+    129.0324,
+    35.1006
+   ],
+   "elevation": 35.7,
+   "camera": {
+    "heading": 0,
+    "pitch": -30,
+    "range": 800
+   },
+   "name": {
+    "zh-TW": "龍頭山公園・釜山塔",
+    "ja": "龍頭山公園・釜山タワー",
+    "en": "Yongdusan Park & Busan Tower"
+   },
+   "summary": {
+    "zh-TW": "釜山舊市區的山丘公園，山頂的釜山塔可眺望港口與南浦洞街區。",
+    "ja": "釜山旧市街の丘にある公園。頂の釜山タワーからは港と南浦洞の街並みを望めます。",
+    "en": "A hilltop park in Busan's old town, where Busan Tower overlooks the harbour and the Nampo-dong streets."
+   },
+   "history": {
+    "zh-TW": "龍頭山因山形似龍頭而得名。朝鮮時代，日本人居留與貿易的「草梁倭館」就設在這一帶，是 17 世紀後期到 1876 年間兩國貿易與外交的據點。公園內有壬辰倭亂英雄李舜臣將軍的銅像；釜山塔於 1973 年落成，高約 120 公尺。山腳的南浦洞、國際市場與 BIFF 廣場是釜山的傳統商圈。",
+    "ja": "龍頭山は山の形が龍の頭に似ていることからその名がつきました。朝鮮時代には、日本人が居住して貿易を行う「草梁倭館」がこの一帯にあり、17世紀後半から1876年まで両国の貿易と外交の拠点でした。公園には壬辰倭乱の英雄・李舜臣将軍の銅像があり、釜山タワーは1973年に完成した高さ約120メートルの塔です。山の麓の南浦洞、国際市場、BIFF広場は釜山の昔ながらの商業地区です。",
+    "en": "Yongdusan, 'Dragon Head Mountain', is named for its shape. In the Joseon era the Choryang Waegwan — the Japanese trading and residential enclave — stood around here, a hub of trade and diplomacy from the later 17th century until 1876. The park holds a bronze statue of Admiral Yi Sun-sin, hero of the Imjin War, and Busan Tower, completed in 1973, rises about 120 m. At the foot lie Nampo-dong, Gukje Market and BIFF Square, Busan's traditional shopping quarter."
+   },
+   "tips": {
+    "zh-TW": "可搭手扶梯上山；展望台在日落到夜晚時景色最好。",
+    "ja": "エスカレーターで登れます。展望台は日没から夜にかけての景色がおすすめです。",
+    "en": "Escalators take you up the hill; the observation deck is best from sunset into the evening."
+   },
+   "photos": [
+    {
+     "file": "Busan Tower and Yongdusan Park 20200522 002.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Busan Tower and Yongdusan Park 20200522 003.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Busan Tower 20200522 009.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Busan Tower 20200522 006.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "en": "Busan Tower",
+    "ja": "釜山タワー",
+    "zh": "釜山塔"
+   },
+   "buildings": "yongdusan"
+  },
+  {
+   "id": "taejongdae",
+   "region": "busan-west",
+   "category": "coast",
+   "coords": [
+    129.0872,
+    35.0514
+   ],
+   "elevation": 137.7,
+   "camera": {
+    "heading": 0,
+    "pitch": -26,
+    "range": 1500
+   },
+   "name": {
+    "zh-TW": "太宗臺",
+    "ja": "太宗台",
+    "en": "Taejongdae"
+   },
+   "summary": {
+    "zh-TW": "影島南端的海岸懸崖公園，鬱鬱蔥蔥的樹林與海蝕崖交織，是釜山的自然名勝。",
+    "ja": "影島の南端にある海岸の断崖公園。濃い森と海食崖が織りなす、釜山の自然の名所です。",
+    "en": "A coastal cliff park at the southern tip of Yeongdo, where thick woods meet sea cliffs — one of Busan's natural highlights."
+   },
+   "history": {
+    "zh-TW": "太宗臺的名稱相傳來自新羅第 29 代太宗武烈王金春秋，他曾在此射箭遊憩。這片約 3.5 平方公里的海岸公園以斷崖與岩礁聞名，最高處的懸崖旁立有 1906 年啟用的影島燈塔。園內的環狀道路可步行或搭乘遊園小火車；晴天時，從海上可遠望日本的對馬島。",
+    "ja": "太宗台の名は、新羅第29代の太宗武烈王（金春秋）がここで弓を射て遊んだという伝承に由来します。約3.5平方キロの海岸公園は断崖と岩礁で知られ、最も高い崖のそばには1906年に点灯した影島灯台が立っています。園内の周回道路は徒歩か園内を走る小型列車で巡れ、晴れた日には海の向こうに対馬が見えることもあります。",
+    "en": "Taejongdae is said to be named for Silla's King Taejong Muyeol (Kim Chun-chu), who came here to shoot arrows and relax. The roughly 3.5 km² coastal park is known for its cliffs and rocky shore, and a lighthouse dating from 1906 stands beside the highest cliff. A loop road can be walked or toured by park train, and on clear days Japan's Tsushima Island can be seen across the water."
+   },
+   "tips": {
+    "zh-TW": "環園道路約 4 公里，可以搭小火車；海風強，請注意防風與步道安全。",
+    "ja": "周回道路は約4キロで、園内列車も利用できます。海風が強いので、防風対策と足元に注意してください。",
+    "en": "The loop road is about 4 km with a park train; the sea wind is strong, so dress for it and watch your footing."
+   },
+   "photos": [
+    {
+     "file": "Busan Taejongdae 144.jpg",
+     "author": "Michiel1972",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Busan Taejongdae 143.jpg",
+     "author": "Michiel1972",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Busan Taejongdae 157.jpg",
+     "author": "Michiel1972",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Taejongdae in Busan, South Korea.jpg",
+     "author": "Seokjoon Choi",
+     "license": "CC BY 2.0"
+    }
+   ],
+   "wiki": {
+    "en": "Taejongdae",
+    "ja": "太宗台"
+   },
+   "buildings": "taejongdae"
+  },
+  {
+   "id": "songdo",
+   "region": "busan-west",
+   "category": "coast",
+   "coords": [
+    129.0185,
+    35.0762
+   ],
+   "elevation": 3.2,
+   "camera": {
+    "heading": 180,
+    "pitch": -28,
+    "range": 1200
+   },
+   "name": {
+    "zh-TW": "松島海水浴場・海上纜車",
+    "ja": "松島海水浴場・海上ケーブルカー",
+    "en": "Songdo Beach & Sea Cable Car"
+   },
+   "summary": {
+    "zh-TW": "韓國第一座公設海水浴場，海面上的海上纜車與步道，是釜山西側的休閒據點。",
+    "ja": "韓国初の公設海水浴場。海上を渡るケーブルカーと遊歩道が、釜山西側のレジャー拠点です。",
+    "en": "Korea's first public beach, now with a cable car over the sea and walkways — the leisure hub of western Busan."
+   },
+   "history": {
+    "zh-TW": "松島海水浴場於 1913 年開設，被稱為韓國第一座公設海水浴場，曾是殖民時期以來釜山市民的避暑地。海上纜車首次出現於 1964 年，2017 年重新啟用的新纜車從海灘上空穿越到岩南公園。海岸另有延伸到海面上的步道與平台，是看日落與海景的休憩處。",
+    "ja": "松島海水浴場は1913年に開設され、韓国初の公設海水浴場とされる、釜山市民の避暑地です。海上ケーブルカーは1964年に初めて登場し、2017年に再開した新しいケーブルカーが、ビーチの上空から岩南公園へ渡ります。海岸には海上に張り出す遊歩道やテラスもあり、夕日や海景を楽しめます。",
+    "en": "Songdo Beach opened in 1913 and is regarded as Korea's first public beach, a summer retreat for Busan residents since the colonial era. A sea cable car first ran in 1964, and the new one reopened in 2017 carries riders from above the beach to Amnam Park. Walkways and platforms stretch over the water, popular for sunsets and sea views."
+   },
+   "tips": {
+    "zh-TW": "纜車在強風天會停駛；傍晚的夕陽最受歡迎。",
+    "ja": "強風の日はケーブルカーが運休します。夕方の夕日が人気です。",
+    "en": "The cable car stops in strong wind; the sunset hour is the most popular time."
+   },
+   "photos": [
+    {
+     "file": "Songdo Cloud Trails Skywalk Songdo Beach Busan (45749115681).jpg",
+     "author": "bryan...",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Songdo Beach Area and Namhang Bridge in Busan.jpg",
+     "author": "S h y numis",
+     "license": "CC BY 4.0"
+    },
+    {
+     "file": "Busan - Songdo beach.jpg",
+     "author": "Michiel1972",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Songdo Cloud Trails Skywalk Songdo Beach Busan (30809004917).jpg",
+     "author": "bryan...",
+     "license": "CC BY-SA 2.0"
+    }
+   ],
+   "wiki": {
+    "en": "Songdo Beach"
+   },
+   "buildings": "songdo"
+  },
+  {
+   "id": "un-memorial",
+   "region": "busan-west",
+   "category": "memorial",
+   "coords": [
+    129.0955,
+    35.1281
+   ],
+   "elevation": 20.7,
+   "camera": {
+    "heading": 0,
+    "pitch": -30,
+    "range": 900
+   },
+   "name": {
+    "zh-TW": "釜山聯合國紀念公園",
+    "ja": "釜山国連記念公園",
+    "en": "United Nations Memorial Cemetery in Korea"
+   },
+   "summary": {
+    "zh-TW": "世界唯一的聯合國墓園，安葬韓戰期間陣亡的聯合國軍官兵，是和平與紀念的象徵。",
+    "ja": "世界で唯一の国連墓地。朝鮮戦争で戦死した国連軍の将兵が眠り、平和と追悼の象徴となっています。",
+    "en": "The world's only UN cemetery, where United Nations soldiers killed in the Korean War are buried — a symbol of peace and remembrance."
+   },
+   "history": {
+    "zh-TW": "墓園於 1951 年設立，位於釜山南區，是聯合國唯一設置的墓地，約 2,300 位來自十一國的聯合國軍陣亡者長眠於此。1955 年大韓民國政府將此地永久捐贈給聯合國，由聯合國韓國紀念委員會管理。園區有整齊排列的墓碑與各國紀念碑，每年 11 月 11 日會舉行「向釜山轉向（Turn Toward Busan）」的追思儀式。",
+    "ja": "この墓地は1951年に釜山南区に設けられた、国連が管理する唯一の墓地で、11か国の国連軍戦没者約2,300人が眠っています。1955年に大韓民国政府が土地を国連へ永久に寄贈し、国連記念墓地管理委員会が管理しています。整然と並ぶ墓碑や各国の記念碑があり、毎年11月11日には「釜山に向かって黙祷（Turn Toward Busan）」の追悼式が行われます。",
+    "en": "Established in 1951 in Busan's Nam-gu, it is the only cemetery administered by the UN and holds about 2,300 war dead from eleven countries. In 1955 the Republic of Korea donated the land to the United Nations in perpetuity, and it is run by a UN memorial commission. Rows of headstones and national memorials fill the grounds, and each 11 November the 'Turn Toward Busan' remembrance ceremony takes place."
+   },
+   "tips": {
+    "zh-TW": "這裡是莊嚴的追思場所，請安靜、穿著合宜；公園內的紀念館也值得一看。",
+    "ja": "厳粛な追悼の場です。静かに、ふさわしい服装で訪れましょう。園内の記念館も見応えがあります。",
+    "en": "A solemn place of remembrance — be quiet and dress respectfully; the memorial hall inside is worth a look."
+   },
+   "photos": [
+    {
+     "file": "United Nations Memorial Cemetery 03.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0"
+    },
+    {
+     "file": "United Nations Memorial Cemetery 07.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0"
+    },
+    {
+     "file": "United Nations Memorial Cemetery 04.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0"
+    },
+    {
+     "file": "United Nations Memorial Cemetery in Korea 2023 april (1).jpg",
+     "author": "Dudva",
+     "license": "CC0"
+    }
+   ],
+   "wiki": {},
+   "buildings": "un-memorial"
+  }
+ ]
+}

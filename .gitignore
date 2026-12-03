@@ -1,0 +1,12 @@
+# Python 快取
+__pycache__/
+*.pyc
+# 部署暫存
+_site/
+# 編輯器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# 本機預覽設定（Claude 桌面版用）
+.claude/

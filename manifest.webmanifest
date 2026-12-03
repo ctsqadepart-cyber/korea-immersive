@@ -1,0 +1,18 @@
+{
+  "name": "韓國沉浸式旅遊 Korea Immersive Travel",
+  "short_name": "韓國3D",
+  "description": "以 3D 地形、沉浸模式、街景照片與語音導覽探索韓國首爾與釜山。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0f1720",
+  "theme_color": "#0f1720",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 網站圖示：月亮、雪山（羊蹄山）與薰衣草田 -->
+  <rect width="64" height="64" rx="14" fill="#0f1720"/>
+  <circle cx="48" cy="15" r="5" fill="#ffb547"/>
+  <path d="M8 50 L32 18 L56 50 Z" fill="#4f7d96"/>
+  <path d="M32 18 L39 27.5 L35 26 L32 29 L29 26 L25 27.5 Z" fill="#eef3f8"/>
+  <rect x="8" y="50" width="48" height="6" rx="2" fill="#a29bfe"/>
+</svg>

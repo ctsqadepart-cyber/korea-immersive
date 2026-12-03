@@ -1,0 +1,57 @@
+# 推送到 main 分支時：先執行資料檢查，再把網站發佈到 GitHub Pages。
+# 第一次使用請到 GitHub 儲存庫 Settings → Pages → Source 選擇「GitHub Actions」。
+name: 部署韓國沉浸式旅遊到 GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:        # 也可以在 Actions 頁面手動執行
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 取得原始碼
+        uses: actions/checkout@v4
+
+      - name: 準備 Python（只用標準函式庫，不需安裝套件）
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 檢查景點、路線與多語言資料
+        run: python tools/check.py
+
+      - name: 整理要發佈的靜態檔案
+        run: |
+          mkdir -p _site
+          cp -R index.html manifest.webmanifest .nojekyll css js data assets CREDITS.md README.md _site/
+
+      - name: 設定 GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: 上傳網站
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 發佈到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

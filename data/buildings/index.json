@@ -1,0 +1,232 @@
+[
+ {
+  "id": "gyeongbok",
+  "bbox": [
+   126.973,
+   37.577,
+   126.983,
+   37.584
+  ],
+  "file": "data/buildings/gyeongbok.json"
+ },
+ {
+  "id": "bukchon",
+  "bbox": [
+   126.983,
+   37.579,
+   126.989,
+   37.585
+  ],
+  "file": "data/buildings/bukchon.json"
+ },
+ {
+  "id": "changdeok",
+  "bbox": [
+   126.989,
+   37.578,
+   126.996,
+   37.583
+  ],
+  "file": "data/buildings/changdeok.json"
+ },
+ {
+  "id": "jongmyo",
+  "bbox": [
+   126.993,
+   37.572,
+   127.0,
+   37.577
+  ],
+  "file": "data/buildings/jongmyo.json"
+ },
+ {
+  "id": "deoksu",
+  "bbox": [
+   126.973,
+   37.563,
+   126.98,
+   37.568
+  ],
+  "file": "data/buildings/deoksu.json"
+ },
+ {
+  "id": "cheonggye",
+  "bbox": [
+   126.98,
+   37.567,
+   126.99,
+   37.571
+  ],
+  "file": "data/buildings/cheonggye.json"
+ },
+ {
+  "id": "ddp",
+  "bbox": [
+   127.006,
+   37.565,
+   127.014,
+   37.57
+  ],
+  "file": "data/buildings/ddp.json"
+ },
+ {
+  "id": "namsan",
+  "bbox": [
+   126.984,
+   37.549,
+   126.993,
+   37.554
+  ],
+  "file": "data/buildings/namsan.json"
+ },
+ {
+  "id": "myeongdong",
+  "bbox": [
+   126.983,
+   37.561,
+   126.991,
+   37.565
+  ],
+  "file": "data/buildings/myeongdong.json"
+ },
+ {
+  "id": "banpo",
+  "bbox": [
+   126.993,
+   37.51,
+   127.001,
+   37.516
+  ],
+  "file": "data/buildings/banpo.json"
+ },
+ {
+  "id": "lotte",
+  "bbox": [
+   127.099,
+   37.509,
+   127.109,
+   37.515
+  ],
+  "file": "data/buildings/lotte.json"
+ },
+ {
+  "id": "haeundae",
+  "bbox": [
+   129.156,
+   35.157,
+   129.168,
+   35.163
+  ],
+  "file": "data/buildings/haeundae.json"
+ },
+ {
+  "id": "gwangalli",
+  "bbox": [
+   129.11,
+   35.15,
+   129.12,
+   35.156
+  ],
+  "file": "data/buildings/gwangalli.json"
+ },
+ {
+  "id": "cinema",
+  "bbox": [
+   129.123,
+   35.169,
+   129.131,
+   35.174
+  ],
+  "file": "data/buildings/cinema.json"
+ },
+ {
+  "id": "yonggungsa",
+  "bbox": [
+   129.22,
+   35.186,
+   129.226,
+   35.191
+  ],
+  "file": "data/buildings/yonggungsa.json"
+ },
+ {
+  "id": "oryukdo",
+  "bbox": [
+   129.12,
+   35.097,
+   129.127,
+   35.102
+  ],
+  "file": "data/buildings/oryukdo.json"
+ },
+ {
+  "id": "beomeosa",
+  "bbox": [
+   129.063,
+   35.2805,
+   129.07,
+   35.285
+  ],
+  "file": "data/buildings/beomeosa.json"
+ },
+ {
+  "id": "gamcheon",
+  "bbox": [
+   129.007,
+   35.095,
+   129.014,
+   35.1
+  ],
+  "file": "data/buildings/gamcheon.json"
+ },
+ {
+  "id": "jagalchi",
+  "bbox": [
+   129.027,
+   35.094,
+   129.0345,
+   35.0984
+  ],
+  "file": "data/buildings/jagalchi.json"
+ },
+ {
+  "id": "yongdusan",
+  "bbox": [
+   129.03,
+   35.099,
+   129.036,
+   35.103
+  ],
+  "file": "data/buildings/yongdusan.json"
+ },
+ {
+  "id": "taejongdae",
+  "bbox": [
+   129.083,
+   35.049,
+   129.091,
+   35.054
+  ],
+  "file": "data/buildings/taejongdae.json"
+ },
+ {
+  "id": "songdo",
+  "bbox": [
+   129.015,
+   35.074,
+   129.022,
+   35.079
+  ],
+  "file": "data/buildings/songdo.json"
+ },
+ {
+  "id": "un-memorial",
+  "bbox": [
+   129.092,
+   35.126,
+   129.1,
+   35.131
+  ],
+  "file": "data/buildings/un-memorial.json"
+ }
+]
