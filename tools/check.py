@@ -4,9 +4,9 @@
 
 檢查項目：
   1. data/*.json 都是合法 JSON
-  2. 每個景點都有三種語言的名稱、簡介、歷史、提示，以及座標、照片
+  2. 每個景點都有四種語言的名稱、簡介、歷史、提示，以及座標、照片
   3. 路線引用的景點都存在；景點引用的建築區域檔都存在
-  4. i18n.json 每個字串都有三種語言
+  4. i18n.json 每個字串都有四種語言
   5. index.html 參照的本機檔案都存在
   6. CREDITS.md 與 places.json 的照片清單一致（不一致請執行 tools/make_credits.py）
 
@@ -18,7 +18,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ("zh-TW", "ja", "en")
+LANGS = ("zh-TW", "ja", "ko", "en")
 errors = []
 
 

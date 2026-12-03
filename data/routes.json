@@ -14,17 +14,20 @@
    "name": {
     "zh-TW": "首爾・朝鮮王朝宮殿巡禮",
     "ja": "ソウル・朝鮮王朝の宮殿めぐり",
-    "en": "Seoul: Joseon Palaces Walk"
+    "en": "Seoul: Joseon Palaces Walk",
+    "ko": "서울·조선 궁궐 순례"
    },
    "description": {
     "zh-TW": "從景福宮出發，穿過北村韓屋巷弄到昌德宮與宗廟，最後在德壽宮的石牆路結束，一天走完朝鮮王朝的核心。",
     "ja": "景福宮を出発し、北村の韓屋の路地から昌徳宮と宗廟へ。最後は徳寿宮の石垣の道で締めくくる、朝鮮王朝の中心を巡る1日コースです。",
-    "en": "From Gyeongbokgung through the hanok lanes of Bukchon to Changdeokgung and Jongmyo, ending on the stone-wall road at Deoksugung — the heart of Joseon in a day."
+    "en": "From Gyeongbokgung through the hanok lanes of Bukchon to Changdeokgung and Jongmyo, ending on the stone-wall road at Deoksugung — the heart of Joseon in a day.",
+    "ko": "경복궁에서 출발해 북촌 한옥 골목을 지나 창덕궁과 종묘를 거쳐 덕수궁 돌담길에서 마무리하는, 하루 만에 조선 왕조의 중심을 걷는 코스입니다."
    },
    "duration": {
     "zh-TW": "建議 1 天",
     "ja": "目安 1日",
-    "en": "1 day"
+    "en": "1 day",
+    "ko": "추천 1일"
    }
   },
   {
@@ -42,17 +45,20 @@
    "name": {
     "zh-TW": "首爾・都心、漢江與夜景",
     "ja": "ソウル・都心・漢江と夜景",
-    "en": "Seoul: Downtown, Han River & Night Views"
+    "en": "Seoul: Downtown, Han River & Night Views",
+    "ko": "서울·도심, 한강과 야경"
    },
    "description": {
     "zh-TW": "沿清溪川走到東大門設計廣場，再到明洞聖堂與南山塔，晚上在盤浦大橋看噴泉，最後以樂天世界塔收尾。",
     "ja": "清渓川に沿って東大門デザインプラザへ。明洞聖堂と南山タワーを経て、夜は盤浦大橋の噴水を見て、最後はロッテワールドタワーへ。",
-    "en": "Follow Cheonggyecheon to Dongdaemun Design Plaza, then Myeongdong Cathedral and Namsan Tower, watch the Banpo fountain at night and finish at Lotte World Tower."
+    "en": "Follow Cheonggyecheon to Dongdaemun Design Plaza, then Myeongdong Cathedral and Namsan Tower, watch the Banpo fountain at night and finish at Lotte World Tower.",
+    "ko": "청계천을 따라 동대문디자인플라자로 가서 명동성당과 남산타워를 거치고, 밤에는 반포대교 분수를 보고 롯데월드타워로 마무리합니다."
    },
    "duration": {
     "zh-TW": "建議 1～2 天",
     "ja": "目安 1〜2日",
-    "en": "1–2 days"
+    "en": "1–2 days",
+    "ko": "추천 1~2일"
    }
   },
   {
@@ -67,17 +73,20 @@
    "name": {
     "zh-TW": "首爾・山與城的天際線",
     "ja": "ソウル・山と街のスカイライン",
-    "en": "Seoul: Mountains & Skyline"
+    "en": "Seoul: Mountains & Skyline",
+    "ko": "서울·산과 도시의 스카이라인"
    },
    "description": {
     "zh-TW": "從北漢山白雲臺的高處鳥瞰首爾，再下到北村，最後登上南山，比較三個高度看到的城市。",
     "ja": "北漢山・白雲台からソウルを見下ろし、北村へ下りて、最後は南山に登る。3つの高さから街を見比べるコースです。",
-    "en": "See Seoul from high on Baegundae in Bukhansan, drop into Bukchon, then climb Namsan — three heights, three views of the city."
+    "en": "See Seoul from high on Baegundae in Bukhansan, drop into Bukchon, then climb Namsan — three heights, three views of the city.",
+    "ko": "북한산 백운대의 높은 곳에서 서울을 내려다보고, 북촌으로 내려와 마지막으로 남산에 오르며 세 가지 높이에서 도시를 비교해 보는 코스입니다."
    },
    "duration": {
     "zh-TW": "建議 1 天",
     "ja": "目安 1日",
-    "en": "1 day"
+    "en": "1 day",
+    "ko": "추천 1일"
    }
   },
   {
@@ -95,17 +104,20 @@
    "name": {
     "zh-TW": "釜山・海岸線與夜景",
     "ja": "釜山・海岸線と夜景",
-    "en": "Busan: Coastline & Night Views"
+    "en": "Busan: Coastline & Night Views",
+    "ko": "부산·해안선과 야경"
    },
    "description": {
     "zh-TW": "從海東龍宮寺的海邊寺院出發，經海雲台、釜山電影殿堂與廣安里，再到五六島與聯合國紀念公園。",
     "ja": "海辺の寺・海東龍宮寺から海雲台、釜山映画の殿堂、広安里を経て、五六島と国連記念公園へ。",
-    "en": "From the seaside temple of Haedong Yonggungsa via Haeundae, the Busan Cinema Center and Gwangalli to Oryukdo and the UN Memorial Cemetery."
+    "en": "From the seaside temple of Haedong Yonggungsa via Haeundae, the Busan Cinema Center and Gwangalli to Oryukdo and the UN Memorial Cemetery.",
+    "ko": "바닷가 사찰 해동용궁사에서 출발해 해운대, 영화의전당, 광안리를 거쳐 오륙도와 유엔기념공원까지 이어집니다."
    },
    "duration": {
     "zh-TW": "建議 2 天",
     "ja": "目安 2日",
-    "en": "2 days"
+    "en": "2 days",
+    "ko": "추천 2일"
    }
   },
   {
@@ -122,17 +134,20 @@
    "name": {
     "zh-TW": "釜山・南浦老街與港口",
     "ja": "釜山・南浦の旧市街と港",
-    "en": "Busan: Nampo Old Town & Harbour"
+    "en": "Busan: Nampo Old Town & Harbour",
+    "ko": "부산·남포동 구도심과 항구"
    },
    "description": {
     "zh-TW": "龍頭山與札嘎其市場一帶是釜山的舊港區，接著走訪彩色的甘川洞，最後到松島與影島的太宗臺看海。",
     "ja": "龍頭山とチャガルチ市場は釜山の旧港エリア。続いて色鮮やかな甘川洞を訪ね、最後は松島と影島の太宗台で海を眺めます。",
-    "en": "Yongdusan and Jagalchi are Busan's old harbour quarter; then colourful Gamcheon, and finally the sea at Songdo and Taejongdae on Yeongdo."
+    "en": "Yongdusan and Jagalchi are Busan's old harbour quarter; then colourful Gamcheon, and finally the sea at Songdo and Taejongdae on Yeongdo.",
+    "ko": "용두산과 자갈치시장은 부산의 옛 항구 지역입니다. 이어 알록달록한 감천문화마을을 찾고, 마지막으로 송도와 영도 태종대에서 바다를 바라봅니다."
    },
    "duration": {
     "zh-TW": "建議 2 天",
     "ja": "目安 2日",
-    "en": "2 days"
+    "en": "2 days",
+    "ko": "추천 2일"
    }
   },
   {
@@ -149,17 +164,20 @@
    "name": {
     "zh-TW": "縱貫韓國：從首爾到釜山",
     "ja": "韓国縦断：ソウルから釜山へ",
-    "en": "Across Korea: Seoul to Busan"
+    "en": "Across Korea: Seoul to Busan",
+    "ko": "한국 종단: 서울에서 부산까지"
    },
    "description": {
     "zh-TW": "從景福宮與樂天世界塔的首爾，飛越約 330 公里的國土，抵達釜山的梵魚寺、龍頭山與海雲台，一次體驗兩座城市的不同風貌。",
     "ja": "景福宮とロッテワールドタワーのソウルから、約330キロの国土を飛び越え、釜山の梵魚寺、龍頭山、海雲台へ。2つの都市の違いを一度に味わえます。",
-    "en": "From Gyeongbokgung and Lotte World Tower in Seoul, fly across about 330 km of Korea to Beomeosa, Yongdusan and Haeundae in Busan — two very different cities in one tour."
+    "en": "From Gyeongbokgung and Lotte World Tower in Seoul, fly across about 330 km of Korea to Beomeosa, Yongdusan and Haeundae in Busan — two very different cities in one tour.",
+    "ko": "경복궁과 롯데월드타워의 서울에서 약 330km의 국토를 날아 부산의 범어사, 용두산, 해운대에 도착해 두 도시의 서로 다른 매력을 한 번에 즐기는 코스입니다."
    },
    "duration": {
     "zh-TW": "建議 4～5 天",
     "ja": "目安 4〜5日",
-    "en": "4–5 days"
+    "en": "4–5 days",
+    "ko": "추천 4~5일"
    }
   }
  ]

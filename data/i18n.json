@@ -11,6 +11,11 @@
    "speech": "ja-JP"
   },
   {
+   "code": "ko",
+   "label": "한국어",
+   "speech": "ko-KR"
+  },
+  {
    "code": "en",
    "label": "English",
    "speech": "en-US"
@@ -20,532 +25,638 @@
   "appName": {
    "zh-TW": "韓國沉浸式旅遊",
    "ja": "韓国イマーシブ旅行",
-   "en": "Korea Immersive Travel"
+   "en": "Korea Immersive Travel",
+   "ko": "한국 몰입형 여행"
   },
   "subtitle": {
    "zh-TW": "3D 探索首爾與釜山",
    "ja": "3Dでソウルと釜山を探検",
-   "en": "Explore Seoul & Busan in 3D"
+   "en": "Explore Seoul & Busan in 3D",
+   "ko": "서울과 부산을 3D로 탐험"
   },
   "loading": {
    "zh-TW": "正在載入 3D 地形…",
    "ja": "3D地形を読み込み中…",
-   "en": "Loading 3D terrain…"
+   "en": "Loading 3D terrain…",
+   "ko": "3D 지형을 불러오는 중…"
   },
   "webglError": {
    "zh-TW": "您的瀏覽器不支援 WebGL，無法顯示 3D 地圖。",
    "ja": "お使いのブラウザはWebGLに対応していないため、3D地図を表示できません。",
-   "en": "Your browser does not support WebGL, so the 3D map cannot be shown."
+   "en": "Your browser does not support WebGL, so the 3D map cannot be shown.",
+   "ko": "브라우저가 WebGL을 지원하지 않아 3D 지도를 표시할 수 없습니다."
   },
   "cesiumError": {
    "zh-TW": "無法載入 CesiumJS，請確認網路連線後重新整理。",
    "ja": "CesiumJSを読み込めません。接続を確認して再読み込みしてください。",
-   "en": "CesiumJS could not be loaded. Check your connection and reload."
+   "en": "CesiumJS could not be loaded. Check your connection and reload.",
+   "ko": "CesiumJS를 불러오지 못했습니다. 연결을 확인하고 다시 불러오세요."
   },
   "places": {
    "zh-TW": "景點",
    "ja": "スポット",
-   "en": "Places"
+   "en": "Places",
+   "ko": "명소"
   },
   "routes": {
    "zh-TW": "路線",
    "ja": "ルート",
-   "en": "Routes"
+   "en": "Routes",
+   "ko": "코스"
   },
   "allRegions": {
    "zh-TW": "全部",
    "ja": "すべて",
-   "en": "All"
+   "en": "All",
+   "ko": "전체"
   },
   "search": {
    "zh-TW": "搜尋景點…",
    "ja": "スポットを検索…",
-   "en": "Search places…"
+   "en": "Search places…",
+   "ko": "명소 검색…"
   },
   "home": {
    "zh-TW": "全韓鳥瞰",
    "ja": "韓国全体を見る",
-   "en": "Overview"
+   "en": "Overview",
+   "ko": "전체 보기"
   },
   "night": {
    "zh-TW": "夜景",
    "ja": "夜景",
-   "en": "Night"
+   "en": "Night",
+   "ko": "야경"
   },
   "day": {
    "zh-TW": "白天",
    "ja": "昼",
-   "en": "Day"
+   "en": "Day",
+   "ko": "낮"
   },
   "flight": {
    "zh-TW": "自由飛行",
    "ja": "自由飛行",
-   "en": "Free flight"
+   "en": "Free flight",
+   "ko": "자유 비행"
   },
   "fullscreen": {
    "zh-TW": "全螢幕",
    "ja": "全画面",
-   "en": "Fullscreen"
+   "en": "Fullscreen",
+   "ko": "전체 화면"
   },
   "exitFullscreen": {
    "zh-TW": "離開全螢幕",
    "ja": "全画面を終了",
-   "en": "Exit fullscreen"
+   "en": "Exit fullscreen",
+   "ko": "전체 화면 종료"
   },
   "layerPhoto": {
    "zh-TW": "航空照片",
    "ja": "航空写真",
-   "en": "Aerial"
+   "en": "Aerial",
+   "ko": "항공사진"
   },
   "layerMap": {
    "zh-TW": "地圖",
    "ja": "地図",
-   "en": "Map"
+   "en": "Map",
+   "ko": "지도"
   },
   "language": {
    "zh-TW": "語言",
    "ja": "言語",
-   "en": "Language"
+   "en": "Language",
+   "ko": "언어"
   },
   "menu": {
    "zh-TW": "選單",
    "ja": "メニュー",
-   "en": "Menu"
+   "en": "Menu",
+   "ko": "메뉴"
   },
   "close": {
    "zh-TW": "關閉",
    "ja": "閉じる",
-   "en": "Close"
+   "en": "Close",
+   "ko": "닫기"
   },
   "back": {
    "zh-TW": "返回",
    "ja": "戻る",
-   "en": "Back"
+   "en": "Back",
+   "ko": "뒤로"
   },
   "enterImmersive": {
    "zh-TW": "進入沉浸模式",
    "ja": "イマーシブモードへ",
-   "en": "Enter immersive view"
+   "en": "Enter immersive view",
+   "ko": "몰입 모드 시작"
   },
   "exitImmersive": {
    "zh-TW": "離開沉浸模式",
    "ja": "イマーシブを終了",
-   "en": "Exit immersive view"
+   "en": "Exit immersive view",
+   "ko": "몰입 모드 종료"
   },
   "overview": {
    "zh-TW": "簡介",
    "ja": "概要",
-   "en": "Overview"
+   "en": "Overview",
+   "ko": "개요"
   },
   "history": {
    "zh-TW": "歷史",
    "ja": "歴史",
-   "en": "History"
+   "en": "History",
+   "ko": "역사"
   },
   "streetView": {
    "zh-TW": "街景照片",
    "ja": "街並み写真",
-   "en": "Street photos"
+   "en": "Street photos",
+   "ko": "거리 사진"
   },
   "tips": {
    "zh-TW": "旅遊小提示",
    "ja": "旅のヒント",
-   "en": "Travel tip"
+   "en": "Travel tip",
+   "ko": "여행 팁"
   },
   "elevation": {
    "zh-TW": "海拔",
    "ja": "標高",
-   "en": "Elevation"
+   "en": "Elevation",
+   "ko": "해발"
   },
   "playGuide": {
    "zh-TW": "語音導覽",
    "ja": "音声ガイド",
-   "en": "Audio guide"
+   "en": "Audio guide",
+   "ko": "음성 안내"
   },
   "stopGuide": {
    "zh-TW": "停止導覽",
    "ja": "ガイド停止",
-   "en": "Stop guide"
+   "en": "Stop guide",
+   "ko": "안내 중지"
   },
   "noVoice": {
    "zh-TW": "此裝置沒有可用的語音，請改用其他瀏覽器或在系統設定中安裝語音。",
    "ja": "この端末には利用できる音声がありません。別のブラウザを使うか、システム設定で音声を追加してください。",
-   "en": "No speech voice is available on this device. Try another browser or install a voice in system settings."
+   "en": "No speech voice is available on this device. Try another browser or install a voice in system settings.",
+   "ko": "이 기기에서 사용할 수 있는 음성이 없습니다. 다른 브라우저를 사용하거나 시스템 설정에서 음성을 설치해 보세요."
   },
   "voiceFallback": {
    "zh-TW": "找不到此語言的語音，改用裝置預設語音。",
    "ja": "この言語の音声が見つからないため、既定の音声で再生します。",
-   "en": "No voice for this language was found; using the device default."
+   "en": "No voice for this language was found; using the device default.",
+   "ko": "이 언어의 음성을 찾지 못해 기기 기본 음성을 사용합니다."
   },
   "voice": {
    "zh-TW": "語音導覽聲音",
    "ja": "音声ガイドの声",
-   "en": "Audio guide voice"
+   "en": "Audio guide voice",
+   "ko": "안내 음성"
   },
   "voiceAuto": {
    "zh-TW": "自動（台灣華語優先）",
    "ja": "自動",
-   "en": "Automatic"
+   "en": "Automatic",
+   "ko": "자동"
   },
   "voiceTest": {
    "zh-TW": "試聽",
    "ja": "試聴",
-   "en": "Test"
+   "en": "Test",
+   "ko": "미리 듣기"
   },
   "voiceSample": {
    "zh-TW": "歡迎使用語音導覽，這是台灣華語的聲音。",
    "ja": "音声ガイドへようこそ。",
-   "en": "Welcome to the audio guide."
+   "en": "Welcome to the audio guide.",
+   "ko": "음성 안내에 오신 것을 환영합니다."
   },
   "voiceNone": {
    "zh-TW": "此裝置沒有可用的聲音",
    "ja": "利用できる音声がありません",
-   "en": "No voices available"
+   "en": "No voices available",
+   "ko": "사용할 수 있는 음성이 없습니다"
   },
   "noTaiwanVoice": {
    "zh-TW": "此裝置沒有華語（國語）語音，可能會以其他語言朗讀。請在系統設定加入「中文（台灣）」語音，或到「關於」選擇聲音。",
    "ja": "この端末には中国語（台湾）の音声がありません。システム設定で音声を追加してください。",
-   "en": "No Mandarin (Taiwan) voice is installed on this device. Add a Chinese (Taiwan) voice in system settings."
+   "en": "No Mandarin (Taiwan) voice is installed on this device. Add a Chinese (Taiwan) voice in system settings.",
+   "ko": "이 기기에는 중국어(대만) 음성이 설치되어 있지 않습니다. 시스템 설정에서 중국어(대만) 음성을 추가해 주세요."
   },
   "timeOfDay": {
    "zh-TW": "時間",
    "ja": "時刻",
-   "en": "Time of day"
+   "en": "Time of day",
+   "ko": "시간대"
   },
   "orbit": {
    "zh-TW": "環繞",
    "ja": "周回",
-   "en": "Orbit"
+   "en": "Orbit",
+   "ko": "선회"
   },
   "panorama": {
    "zh-TW": "環景照片",
    "ja": "パノラマ",
-   "en": "Panorama"
+   "en": "Panorama",
+   "ko": "파노라마"
   },
   "openMapillary": {
    "zh-TW": "在 Mapillary 開啟街景",
    "ja": "Mapillaryで街並みを見る",
-   "en": "Open street-level view on Mapillary"
+   "en": "Open street-level view on Mapillary",
+   "ko": "Mapillary에서 거리뷰 열기"
   },
   "mapillaryTitle": {
    "zh-TW": "Mapillary 街景",
    "ja": "Mapillary ストリートビュー",
-   "en": "Mapillary street view"
+   "en": "Mapillary street view",
+   "ko": "Mapillary 거리뷰"
   },
   "nearbyPhotos": {
    "zh-TW": "附近的實景照片",
    "ja": "周辺の写真",
-   "en": "Nearby photos"
+   "en": "Nearby photos",
+   "ko": "주변 사진"
   },
   "loadNearby": {
    "zh-TW": "載入更多附近照片",
    "ja": "周辺の写真をもっと見る",
-   "en": "Load more nearby photos"
+   "en": "Load more nearby photos",
+   "ko": "주변 사진 더 보기"
   },
   "noNearby": {
    "zh-TW": "附近沒有找到更多照片。",
    "ja": "周辺の写真は見つかりませんでした。",
-   "en": "No more photos were found nearby."
+   "en": "No more photos were found nearby.",
+   "ko": "주변에서 더 이상 사진을 찾지 못했습니다."
   },
   "photoBy": {
    "zh-TW": "攝影",
    "ja": "撮影",
-   "en": "Photo"
+   "en": "Photo",
+   "ko": "사진"
   },
   "readMore": {
    "zh-TW": "維基百科",
    "ja": "Wikipedia",
-   "en": "Wikipedia"
+   "en": "Wikipedia",
+   "ko": "위키백과"
   },
   "flyHere": {
    "zh-TW": "飛往此處",
    "ja": "ここへ飛ぶ",
-   "en": "Fly here"
+   "en": "Fly here",
+   "ko": "이곳으로 이동"
   },
   "viewpoint": {
    "zh-TW": "展望台視角",
    "ja": "展望台から見る",
-   "en": "Viewpoint"
+   "en": "Viewpoint",
+   "ko": "전망 지점"
   },
   "share": {
    "zh-TW": "分享連結",
    "ja": "リンクを共有",
-   "en": "Share link"
+   "en": "Share link",
+   "ko": "링크 공유"
   },
   "copied": {
    "zh-TW": "已複製連結",
    "ja": "リンクをコピーしました",
-   "en": "Link copied"
+   "en": "Link copied",
+   "ko": "링크를 복사했습니다"
   },
   "playRoute": {
    "zh-TW": "開始模擬旅遊",
    "ja": "ツアーを再生",
-   "en": "Play tour"
+   "en": "Play tour",
+   "ko": "투어 시작"
   },
   "pause": {
    "zh-TW": "暫停",
    "ja": "一時停止",
-   "en": "Pause"
+   "en": "Pause",
+   "ko": "일시정지"
   },
   "resume": {
    "zh-TW": "繼續",
    "ja": "再開",
-   "en": "Resume"
+   "en": "Resume",
+   "ko": "재개"
   },
   "next": {
    "zh-TW": "下一站",
    "ja": "次へ",
-   "en": "Next"
+   "en": "Next",
+   "ko": "다음"
   },
   "prev": {
    "zh-TW": "上一站",
    "ja": "前へ",
-   "en": "Previous"
+   "en": "Previous",
+   "ko": "이전"
   },
   "stopTour": {
    "zh-TW": "結束旅程",
    "ja": "ツアー終了",
-   "en": "End tour"
+   "en": "End tour",
+   "ko": "투어 종료"
   },
   "stops": {
    "zh-TW": "站",
    "ja": "か所",
-   "en": "stops"
+   "en": "stops",
+   "ko": "곳"
   },
   "narration": {
    "zh-TW": "旁白",
    "ja": "ナレーション",
-   "en": "Narration"
+   "en": "Narration",
+   "ko": "해설"
   },
   "flyingTo": {
    "zh-TW": "飛往",
    "ja": "移動中",
-   "en": "Flying to"
+   "en": "Flying to",
+   "ko": "이동 중:"
   },
   "arrived": {
    "zh-TW": "抵達",
    "ja": "到着",
-   "en": "Arrived at"
+   "en": "Arrived at",
+   "ko": "도착:"
   },
   "tourDone": {
    "zh-TW": "旅程結束，感謝搭乘！",
    "ja": "ツアー終了です。ご乗車ありがとうございました！",
-   "en": "Tour complete — thanks for flying with us!"
+   "en": "Tour complete — thanks for flying with us!",
+   "ko": "투어가 끝났습니다. 함께해 주셔서 감사합니다!"
   },
   "flightHelpDesk": {
    "zh-TW": "W/S 前進後退．A/D 左右平移．Q/E 下降上升．拖曳滑鼠轉向．Shift 加速．Esc 離開",
    "ja": "W/S 前後・A/D 左右・Q/E 下降/上昇・ドラッグで視点・Shiftで加速・Escで終了",
-   "en": "W/S forward/back · A/D strafe · Q/E down/up · drag to look · Shift = faster · Esc to exit"
+   "en": "W/S forward/back · A/D strafe · Q/E down/up · drag to look · Shift = faster · Esc to exit",
+   "ko": "W/S 앞뒤 · A/D 좌우 · Q/E 하강/상승 · 드래그로 시점 이동 · Shift = 가속 · Esc 종료"
   },
   "flightHelpTouch": {
    "zh-TW": "左側搖桿移動．右側按鈕升降．在畫面上拖曳轉向",
    "ja": "左のスティックで移動・右のボタンで上昇/下降・画面をドラッグして視点移動",
-   "en": "Left stick to move · right buttons to climb/descend · drag the screen to look"
+   "en": "Left stick to move · right buttons to climb/descend · drag the screen to look",
+   "ko": "왼쪽 스틱으로 이동 · 오른쪽 버튼으로 상승/하강 · 화면을 드래그해 시점 이동"
   },
   "altitude": {
    "zh-TW": "高度",
    "ja": "高度",
-   "en": "Altitude"
+   "en": "Altitude",
+   "ko": "고도"
   },
   "speed": {
    "zh-TW": "速度",
    "ja": "速度",
-   "en": "Speed"
+   "en": "Speed",
+   "ko": "속도"
   },
   "exitFlight": {
    "zh-TW": "結束飛行",
    "ja": "飛行終了",
-   "en": "Exit flight"
+   "en": "Exit flight",
+   "ko": "비행 종료"
   },
   "iosFullscreen": {
    "zh-TW": "iPhone 不支援網頁全螢幕：已隱藏介面。點分享按鈕 →「加入主畫面」即可全螢幕開啟。",
    "ja": "iPhoneはWebの全画面に対応していないため、UIを隠しました。共有→「ホーム画面に追加」で全画面表示できます。",
-   "en": "iPhone browsers can't go fullscreen, so the interface is hidden. Use Share → Add to Home Screen for a fullscreen app."
+   "en": "iPhone browsers can't go fullscreen, so the interface is hidden. Use Share → Add to Home Screen for a fullscreen app.",
+   "ko": "iPhone 브라우저는 전체 화면을 지원하지 않아 화면 요소를 숨겼습니다. 공유 → 홈 화면에 추가를 이용하면 전체 화면 앱처럼 쓸 수 있습니다."
   },
   "showUi": {
    "zh-TW": "顯示介面",
    "ja": "UIを表示",
-   "en": "Show UI"
+   "en": "Show UI",
+   "ko": "화면 요소 표시"
   },
   "credits": {
    "zh-TW": "資料來源與授權",
    "ja": "出典とライセンス",
-   "en": "Sources & licences"
+   "en": "Sources & licences",
+   "ko": "출처 및 라이선스"
   },
   "about": {
    "zh-TW": "關於",
    "ja": "このサイトについて",
-   "en": "About"
+   "en": "About",
+   "ko": "소개"
   },
   "aboutText": {
    "zh-TW": "本網站以 CesiumJS 呈現首爾與釜山的 3D 地形（Terrain Tiles 全球高程），衛星影像來自 Sentinel-2 cloudless（EOX）與 Esri World Imagery，地圖來自 OpenStreetMap，建築物輪廓來自 OpenStreetMap，照片來自 Wikimedia Commons，環景檢視使用 Three.js，語音導覽使用瀏覽器內建的語音合成。全部免費、不需任何付費 API。",
    "ja": "CesiumJSでソウルと釜山の3D地形（Terrain Tilesの全球標高）を表示し、衛星画像はSentinel-2 cloudless（EOX）とEsri World Imagery、地図と建物はOpenStreetMap、写真はWikimedia Commons、パノラマ表示はThree.js、音声ガイドはブラウザ内蔵の音声合成を利用しています。有料APIは一切使用していません。",
-   "en": "3D terrain of Seoul and Busan is rendered with CesiumJS from global Terrain Tiles elevation data. Satellite imagery comes from Sentinel-2 cloudless (EOX) and Esri World Imagery, maps and building footprints from OpenStreetMap, photos from Wikimedia Commons, panoramas use Three.js and the audio guide uses your browser's built-in speech synthesis. No paid APIs are used."
+   "en": "3D terrain of Seoul and Busan is rendered with CesiumJS from global Terrain Tiles elevation data. Satellite imagery comes from Sentinel-2 cloudless (EOX) and Esri World Imagery, maps and building footprints from OpenStreetMap, photos from Wikimedia Commons, panoramas use Three.js and the audio guide uses your browser's built-in speech synthesis. No paid APIs are used.",
+   "ko": "이 사이트는 CesiumJS로 서울과 부산의 3D 지형(Terrain Tiles 전 지구 고도 데이터)을 표시합니다. 위성 영상은 Sentinel-2 cloudless(EOX)와 Esri World Imagery, 지도와 건물 윤곽은 OpenStreetMap, 사진은 Wikimedia Commons에서 가져오며, 파노라마는 Three.js, 음성 안내는 브라우저 내장 음성 합성을 사용합니다. 유료 API는 전혀 사용하지 않습니다."
   },
   "toastNightOn": {
    "zh-TW": "已切換為夜景模式",
    "ja": "夜景モードに切り替えました",
-   "en": "Night mode on"
+   "en": "Night mode on",
+   "ko": "야경 모드를 켰습니다"
   },
   "toastNightOff": {
    "zh-TW": "已切換為白天",
    "ja": "昼モードに切り替えました",
-   "en": "Day mode on"
+   "en": "Day mode on",
+   "ko": "낮 모드를 켰습니다"
   },
   "dragHint": {
    "zh-TW": "拖曳探索．雙指縮放",
    "ja": "ドラッグで探索・ピンチで拡大",
-   "en": "Drag to explore · pinch to zoom"
+   "en": "Drag to explore · pinch to zoom",
+   "ko": "드래그로 탐색 · 핀치로 확대/축소"
   },
   "panoError": {
    "zh-TW": "環景照片載入失敗，請稍後再試。",
    "ja": "パノラマ写真を読み込めませんでした。しばらくしてから再度お試しください。",
-   "en": "The panorama could not be loaded. Please try again later."
+   "en": "The panorama could not be loaded. Please try again later.",
+   "ko": "파노라마를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요."
   },
   "panoHint": {
    "zh-TW": "拖曳環顧四周",
    "ja": "ドラッグで見回す",
-   "en": "Drag to look around"
+   "en": "Drag to look around",
+   "ko": "드래그하여 둘러보기"
   },
   "cat_lake": {
    "zh-TW": "湖泊",
    "ja": "湖",
-   "en": "Lake"
+   "en": "Lake",
+   "ko": "호수"
   },
   "cat_zoo": {
    "zh-TW": "動物園",
    "ja": "動物園",
-   "en": "Zoo"
+   "en": "Zoo",
+   "ko": "동물원"
   },
   "cat_church": {
    "zh-TW": "修道院・教堂",
    "ja": "修道院・教会",
-   "en": "Monastery / Church"
+   "en": "Monastery / Church",
+   "ko": "수도원·성당"
   },
   "cat_cape": {
    "zh-TW": "岬角",
    "ja": "岬",
-   "en": "Cape"
+   "en": "Cape",
+   "ko": "곶"
   },
   "cat_flower": {
    "zh-TW": "花田",
    "ja": "花畑",
-   "en": "Flower fields"
+   "en": "Flower fields",
+   "ko": "꽃밭"
   },
   "cat_gusuku": {
    "zh-TW": "城跡（御城）",
    "ja": "グスク",
-   "en": "Gusuku castle"
+   "en": "Gusuku castle",
+   "ko": "구스쿠(성터)"
   },
   "cat_beach": {
    "zh-TW": "海灘・離島",
    "ja": "ビーチ・離島",
-   "en": "Beach & island"
+   "en": "Beach & island",
+   "ko": "해변·섬"
   },
   "cat_memorial": {
    "zh-TW": "和平紀念",
    "ja": "平和祈念",
-   "en": "Peace memorial"
+   "en": "Peace memorial",
+   "ko": "평화 기념"
   },
   "cat_garden": {
    "zh-TW": "庭園",
    "ja": "庭園",
-   "en": "Garden"
+   "en": "Garden",
+   "ko": "정원"
   },
   "cat_landmark": {
    "zh-TW": "地標",
    "ja": "ランドマーク",
-   "en": "Landmark"
+   "en": "Landmark",
+   "ko": "랜드마크"
   },
   "cat_food": {
    "zh-TW": "美食",
    "ja": "グルメ",
-   "en": "Food"
+   "en": "Food",
+   "ko": "먹거리"
   },
   "cat_tomb": {
    "zh-TW": "古墳",
    "ja": "古墳",
-   "en": "Burial mound"
+   "en": "Burial mound",
+   "ko": "고분"
   },
   "cat_mountain": {
    "zh-TW": "山岳",
    "ja": "山",
-   "en": "Mountain"
+   "en": "Mountain",
+   "ko": "산"
   },
   "cat_airport": {
    "zh-TW": "機場",
    "ja": "空港",
-   "en": "Airport"
+   "en": "Airport",
+   "ko": "공항"
   },
   "cat_aquarium": {
    "zh-TW": "水族館",
    "ja": "水族館",
-   "en": "Aquarium"
+   "en": "Aquarium",
+   "ko": "수족관"
   },
   "cat_park": {
    "zh-TW": "公園",
    "ja": "公園",
-   "en": "Park"
+   "en": "Park",
+   "ko": "공원"
   },
   "cat_temple": {
    "zh-TW": "寺院",
    "ja": "寺院",
-   "en": "Temple"
+   "en": "Temple",
+   "ko": "사찰"
   },
   "cat_shrine": {
    "zh-TW": "神社",
    "ja": "神社",
-   "en": "Shrine"
+   "en": "Shrine",
+   "ko": "신사"
   },
   "cat_palace": {
    "zh-TW": "宮殿",
    "ja": "宮殿",
-   "en": "Palace"
+   "en": "Palace",
+   "ko": "궁궐"
   },
   "cat_coast": {
    "zh-TW": "海岸",
    "ja": "海岸",
-   "en": "Coast"
+   "en": "Coast",
+   "ko": "해안"
   },
   "cat_village": {
    "zh-TW": "聚落",
    "ja": "集落",
-   "en": "Village"
+   "en": "Village",
+   "ko": "마을"
   },
   "cat_castle": {
    "zh-TW": "城郭",
    "ja": "城",
-   "en": "Castle"
+   "en": "Castle",
+   "ko": "성"
   },
   "cat_culture": {
    "zh-TW": "文化",
    "ja": "文化",
-   "en": "Culture"
+   "en": "Culture",
+   "ko": "문화"
   },
   "cat_history": {
    "zh-TW": "史蹟",
    "ja": "史跡",
-   "en": "Historic site"
+   "en": "Historic site",
+   "ko": "유적"
   },
   "cat_nature": {
    "zh-TW": "自然",
    "ja": "自然",
-   "en": "Nature"
+   "en": "Nature",
+   "ko": "자연"
   },
   "cat_townscape": {
    "zh-TW": "老街",
    "ja": "町並み",
-   "en": "Old town"
+   "en": "Old town",
+   "ko": "옛 거리"
   },
   "cat_onsen": {
    "zh-TW": "溫泉",
    "ja": "温泉",
-   "en": "Hot spring"
+   "en": "Hot spring",
+   "ko": "온천"
   },
   "cat_heritage": {
    "zh-TW": "世界遺產",
    "ja": "世界遺産",
-   "en": "World Heritage"
+   "en": "World Heritage",
+   "ko": "세계유산"
   }
  }
 }

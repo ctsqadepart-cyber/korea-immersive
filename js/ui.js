@@ -125,7 +125,7 @@ export function fillDetail(place, regions) {
   // 維基百科連結：依語言挑選，日文條目最完整，其他語言沒有時退回日文
   const lang = getLang();
   const wiki = place.wiki || {};
-  const target = lang === 'en' && wiki.en ? ['en', wiki.en] : lang === 'zh-TW' && wiki.zh ? ['zh', wiki.zh] : wiki.ja ? ['ja', wiki.ja] : null;
+  const target = lang === 'en' && wiki.en ? ['en', wiki.en] : lang === 'zh-TW' && wiki.zh ? ['zh', wiki.zh] : lang === 'ko' && wiki.ko ? ['ko', wiki.ko] : wiki.ja ? ['ja', wiki.ja] : wiki.en ? ['en', wiki.en] : null;
   const a = $('#detailWiki');
   if (target) {
     a.href = `https://${target[0]}.wikipedia.org/wiki/${encodeURIComponent(target[1].replace(/ /g, '_'))}`;
